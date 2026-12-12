@@ -41,7 +41,7 @@ jobs:
       - run: ragcheck audit --corpus data/rijksoverheid_faq.jsonl --out out --variants ablation
       # Example gate. On your own system, set thresholds that match your quality bar.
       - run: ragcheck gate --summary out/summary.json --min-hit5 0.30
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v7
         with:
           name: ragcheck-report
           path: out/report.html

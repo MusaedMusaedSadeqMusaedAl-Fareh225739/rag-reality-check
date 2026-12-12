@@ -42,14 +42,7 @@ The check is strict: 215 of the 400 questions kept all their rewrites. All resul
 
 ## The results
 
-| Question style | Keyword search (BM25) | Hybrid search |
-|---|---:|---:|
-| Benchmark wording | 93.5% | 96.7% |
-| Official key terms removed | 39.1% | 42.8% |
-| Reworded, same meaning | 43.7% | 64.7% |
-| Asked like a citizen | **60.0%** | **76.3%** |
-
-*Share of questions with the right page in the top 5 results (hit@5).*
+![Share of questions with the right page in the top 5 (hit@5). Benchmark wording: BM25 93.5%, hybrid 96.7%. Official key terms removed: 39.1%, 42.8%. Reworded: 43.7%, 64.7%. Asked like a citizen: 60.0%, 76.3%.](https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/assets/results.png)
 
 Keyword search loses a third of its score the moment people stop using the official wording. Removing just two key terms cuts it by more than half.
 

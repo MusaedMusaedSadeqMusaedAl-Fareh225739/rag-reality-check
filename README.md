@@ -16,6 +16,7 @@ and what's left when people ask in their own words.
 ![Local first](https://img.shields.io/badge/runs-100%25%20local-FFE35A?labelColor=18202B)
 
 **[Live results](https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/)** ·
+**[Read the write-up](https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/article/)** ·
 **[Full report](https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/report.html)** ·
 **[Try it in 60 seconds](#try-it-in-60-seconds)** ·
 **[How it works](#how-it-works)** ·

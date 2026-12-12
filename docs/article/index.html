@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our RAG benchmark said 93.5%. Real questions said 60%.</title>
+<link rel="canonical" href="https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/article/">
+<meta name="author" content="Musaed Al-Fareh">
+<meta name="description" content="Most RAG test sets reuse the answer's own words. Measured on 400 Dutch government Q&amp;A pages: 93.5% on the benchmark, 60% on questions asked like a citizen.">
+<meta property="og:title" content="Our RAG benchmark said 93.5%. Real questions said 60%.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/article/">
+<meta property="og:image" content="https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/assets/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F3F5F6;--ink:#18202B;--slate:#5A6573;--rule:#D3D9DE;--mark:#FFE35A}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:1.2rem;line-height:1.7}
+main{max-width:720px;margin:0 auto;padding:40px 24px 90px}
+.back{font-family:"Bricolage Grotesque",sans-serif;font-size:1rem;color:var(--slate);text-decoration:none}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:740;font-stretch:90%;font-size:clamp(2.2rem,5.5vw,3.4rem);line-height:1.02;letter-spacing:-.02em;margin:28px 0 18px}
+h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:680;font-size:1.65rem;letter-spacing:-.015em;margin:2.2em 0 .5em}
+.byline{font-family:"Bricolage Grotesque",sans-serif;color:var(--slate);font-size:1rem;margin-bottom:28px}
+img{max-width:100%;border:1px solid var(--rule);border-radius:4px}
+table{border-collapse:collapse;width:100%;font-family:"Bricolage Grotesque",sans-serif;font-size:1rem;margin:1em 0}
+th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left}th:not(:first-child),td:not(:first-child){text-align:right}
+blockquote{margin:1.2em 0;padding:4px 20px;border-left:5px solid var(--mark);background:#fff}
+pre{background:var(--ink);color:#E9EEF2;padding:18px 20px;border-radius:4px;overflow-x:auto;font-size:.88rem;line-height:1.55}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+a{color:var(--ink);text-underline-offset:3px}
+hr{border:0;border-top:1px solid var(--rule);margin:2.5em 0}
+</style></head><body><main>
+<a class="back" href="../">RAG Reality Check</a>
+<h1>Our RAG benchmark said 93.5%. Real questions said 60%.</h1>
+<div class="byline">Musaed Al-Fareh · 12 December 2026</div>
+<p><em>Most RAG test sets quietly reuse the answer's own words. Here is how much that inflates retrieval scores, measured on 400 Dutch government Q&amp;A pages, and a small open-source tool to check your own.</em></p>
+<p><img alt="Benchmark question &quot;Kan ik huurtoeslag krijgen?&quot; is found at rank 1. The same question asked like a citizen is not found in the top 10." src="https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/assets/example.png" /></p>
+<p>Many RAG projects start the same way. Someone needs a number before the demo, so we build a test set: take the FAQ titles, or ask an LLM to write a question for each document, then check whether retrieval finds the right page. The number comes back above 90% and everyone relaxes.</p>
+<p>Then real users arrive and type things like <em>"cant log in after holiday"</em>, and the system that scored 90% can't find the page.</p>
+<p>I wanted to know how big that gap is, measured properly rather than anecdotally. So I built a small audit and ran it on a public corpus.</p>
+<h2>The setup</h2>
+<p>The corpus is 400 "vraag en antwoord" (question and answer) pages from rijksoverheid.nl, the Dutch central government. They are public, licensed CC0, and a realistic RAG use case: citizens asking about benefits, rent, taxes and permits.</p>
+<p>Each page has a title that is itself a question, such as <em>"Kan ik huurtoeslag krijgen?"</em> ("Can I get housing benefit?"). That title is the classic benchmark question, and the page body is the answer. I indexed only the page bodies (indexing the title would make the test trivial) and asked: does retrieval put the right page in the top 5?</p>
+<p>With plain keyword search (BM25), the answer is yes for <strong>93.5%</strong> of questions. Excellent, on paper.</p>
+<h2>The benchmark copies its answers</h2>
+<p>The first thing the audit measures is <strong>leakage</strong>: how many of a question's words appear word-for-word in the page that answers it.</p>
+<p><strong>86% of the benchmark questions are leaky.</strong> On average, 83.5% of a question's content words can be found in its own answer. The question and the answer were written by the same author, in the same official vocabulary. A search engine doesn't need to understand anything; it only has to match strings.</p>
+<p>You can see it in the scores. Leaky questions are found 96.2% of the time; the few clean ones only 76.7%.</p>
+<h2>Asking like a citizen</h2>
+<p>Next, every question is rewritten three ways:</p>
+<ol>
+<li><strong>Official key terms removed.</strong> The two rarest words the question shares with its answer are dropped, like a citizen who doesn't know the term <em>huurtoeslag</em>. This needs no LLM.</li>
+<li><strong>Reworded.</strong> Same meaning, different words.</li>
+<li><strong>Asked like a citizen.</strong> Short, informal, from the person's own situation: <em>"Heb ik recht op extra geld voor mijn huur?"</em> ("Am I entitled to extra money for my rent?")</li>
+</ol>
+<p>The rewrites come from an open-weight model (Gemma 4 12B) running locally.</p>
+<p>Here is the part most evaluations skip. <strong>A rewrite that changes the question makes the comparison unfair</strong>, and LLMs do that often. In an early test, <em>"How do I get an emergency passport?"</em> became <em>"How do I get a passport if I have no money?"</em>. So a second, different model (Qwen3 14B) checks every rewrite: does it ask for exactly the same information? If any rewrite of a question fails, that question is dropped from every style, so all styles are compared on the same questions.</p>
+<p>The check is strict: 215 of the 400 questions kept all their rewrites. All results below are on those 215.</p>
+<h2>The results</h2>
+<table>
+<thead>
+<tr>
+<th>Question style</th>
+<th style="text-align: right;">Keyword search (BM25)</th>
+<th style="text-align: right;">Hybrid search</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Benchmark wording</td>
+<td style="text-align: right;">93.5%</td>
+<td style="text-align: right;">96.7%</td>
+</tr>
+<tr>
+<td>Official key terms removed</td>
+<td style="text-align: right;">39.1%</td>
+<td style="text-align: right;">42.8%</td>
+</tr>
+<tr>
+<td>Reworded, same meaning</td>
+<td style="text-align: right;">43.7%</td>
+<td style="text-align: right;">64.7%</td>
+</tr>
+<tr>
+<td>Asked like a citizen</td>
+<td style="text-align: right;"><strong>60.0%</strong></td>
+<td style="text-align: right;"><strong>76.3%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>Share of questions with the right page in the top 5 results (hit@5).</em></p>
+<p>Keyword search loses a third of its score the moment people stop using the official wording. Removing just two key terms cuts it by more than half.</p>
+<p><img alt="The results page: copied words highlighted, citizen questions, and the leakage grid" src="https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/assets/demo.gif" /></p>
+<h2>Is hybrid search really better? Decide before you look</h2>
+<p>Hybrid search (keywords plus embeddings, merged with reciprocal rank fusion) scores higher on citizen questions. But "the new thing scored higher" is exactly how teams fool themselves, so I wrote the decision rule into a file <strong>before</strong> the run:</p>
+<blockquote>
+<p>Switch to hybrid only if it gains at least 3 points of hit@5 on citizen-style questions, with p &lt; 0.05 on an exact McNemar test.</p>
+</blockquote>
+<p>The report prints the file's SHA-256, so the rule can't be quietly changed afterwards.</p>
+<p>Result: <strong>GO</strong>. Hybrid gains 16.3 points (95% interval 11.2 to 21.4). Of the questions where the two systems disagree, 36 were found only by hybrid and 1 only by BM25 (p &lt; 0.0001).</p>
+<h2>What this means for your RAG system</h2>
+<ol>
+<li><strong>Check your test set for leakage before trusting any score.</strong> If most questions share most of their words with the answer, the score is measuring string matching.</li>
+<li><strong>Test with questions phrased like your users.</strong> Real questions from your logs are best. LLM rewrites are a good second choice, but only with a meaning check by a different model.</li>
+<li><strong>Never let a model grade its own work.</strong> The model that writes rewrites or answers shouldn't be the one that checks them.</li>
+<li><strong>Write the decision rule down before the experiment.</strong> A paired test on the same questions (McNemar) is cheap and much harder to fool yourself with than two averages side by side.</li>
+</ol>
+<h2>Try it</h2>
+<p>I packaged this as <strong>RAG Reality Check</strong>, an open-source Python tool. It runs offline with no GPU (BM25 and key-term removal), or with any OpenAI-compatible model server such as Ollama or vLLM for the rewrites, hybrid search and an LLM judge. Everything in this article ran on one laptop GPU with local models, so no documents left the machine.</p>
+<pre><code class="language-bash">git clone --depth 1 https://github.com/MusaedMusaedSadeqMusaedAl-Fareh225739/rag-reality-check
+cd rag-reality-check &amp;&amp; pip install .
+ragcheck audit --corpus data/rijksoverheid_faq.jsonl --out out
+</code></pre>
+<p>It also calibrates the LLM judge against a person's labels (Cohen's kappa) and has a CI gate that fails a build when realistic quality drops.</p>
+<ul>
+<li>Code: <a href="https://github.com/MusaedMusaedSadeqMusaedAl-Fareh225739/rag-reality-check">github.com/MusaedMusaedSadeqMusaedAl-Fareh225739/rag-reality-check</a></li>
+<li>Live results: <a href="https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/">the interactive results page</a></li>
+<li>Full report with confidence intervals: <a href="https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/report.html">report</a></li>
+</ul>
+<h2>Limits</h2>
+<p>This is one corpus in one language and domain. The strict meaning check means questions that are easy to rephrase may be over-represented among the 215. LLM-written "citizen" questions approximate real users; they don't replace real logs. BM25 here is a baseline, not a tuned production retriever. Results on other corpora are very welcome.</p>
+<hr />
+<p><em>I'm Musaed Al-Fareh, an AI engineer in the Netherlands working on LLM evaluation and efficient open-weight model serving. If you'd like this audit run on your own RAG system, get in touch through <a href="https://www.alfareh.nl/">alfareh.nl</a>.</em></p>
+</main></body></html>

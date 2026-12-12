@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,13 +7,13 @@ name = "rag-reality-check"
 version = "0.1.0"
 description = "Find out how well your RAG system works on questions real users ask: leakage detection, realistic test sets, judge calibration and pre-registered comparisons."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["httpx>=0.25", "pyyaml>=6"]
 keywords = ["rag", "evaluation", "llm", "retrieval", "llm-as-judge", "benchmark"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 

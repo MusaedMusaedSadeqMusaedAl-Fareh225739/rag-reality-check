@@ -55,38 +55,7 @@ hr{border:0;border-top:1px solid var(--rule);margin:2.5em 0}
 <p>Here is the part most evaluations skip. <strong>A rewrite that changes the question makes the comparison unfair</strong>, and LLMs do that often. In an early test, <em>"How do I get an emergency passport?"</em> became <em>"How do I get a passport if I have no money?"</em>. So a second, different model (Qwen3 14B) checks every rewrite: does it ask for exactly the same information? If any rewrite of a question fails, that question is dropped from every style, so all styles are compared on the same questions.</p>
 <p>The check is strict: 215 of the 400 questions kept all their rewrites. All results below are on those 215.</p>
 <h2>The results</h2>
-<table>
-<thead>
-<tr>
-<th>Question style</th>
-<th style="text-align: right;">Keyword search (BM25)</th>
-<th style="text-align: right;">Hybrid search</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Benchmark wording</td>
-<td style="text-align: right;">93.5%</td>
-<td style="text-align: right;">96.7%</td>
-</tr>
-<tr>
-<td>Official key terms removed</td>
-<td style="text-align: right;">39.1%</td>
-<td style="text-align: right;">42.8%</td>
-</tr>
-<tr>
-<td>Reworded, same meaning</td>
-<td style="text-align: right;">43.7%</td>
-<td style="text-align: right;">64.7%</td>
-</tr>
-<tr>
-<td>Asked like a citizen</td>
-<td style="text-align: right;"><strong>60.0%</strong></td>
-<td style="text-align: right;"><strong>76.3%</strong></td>
-</tr>
-</tbody>
-</table>
-<p><em>Share of questions with the right page in the top 5 results (hit@5).</em></p>
+<p><img alt="Share of questions with the right page in the top 5 (hit@5). Benchmark wording: BM25 93.5%, hybrid 96.7%. Official key terms removed: 39.1%, 42.8%. Reworded: 43.7%, 64.7%. Asked like a citizen: 60.0%, 76.3%." src="https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/assets/results.png" /></p>
 <p>Keyword search loses a third of its score the moment people stop using the official wording. Removing just two key terms cuts it by more than half.</p>
 <p><img alt="The results page: copied words highlighted, citizen questions, and the leakage grid" src="https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/assets/demo.gif" /></p>
 <h2>Is hybrid search really better? Decide before you look</h2>

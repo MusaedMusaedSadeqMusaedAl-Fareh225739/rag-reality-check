@@ -1,0 +1,23 @@
+name: Bug report
+description: Something gives a wrong result or crashes
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: The command you ran, what you expected, and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output or traceback
+      render: shell
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: ragcheck version, Python version, OS, and model server (Ollama, vLLM, API...)
+    validations:
+      required: true

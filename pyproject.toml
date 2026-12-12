@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-reality-check"
+version = "0.1.0"
+description = "Find out how well your RAG system works on questions real users ask: leakage detection, realistic test sets, judge calibration and pre-registered comparisons."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.25", "pyyaml>=6"]
+keywords = ["rag", "evaluation", "llm", "retrieval", "llm-as-judge", "benchmark"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+authors = [{ name = "Musaed Al-Fareh" }]
+
+[project.urls]
+Homepage = "https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/"
+Repository = "https://github.com/MusaedMusaedSadeqMusaedAl-Fareh225739/rag-reality-check"
+Issues = "https://github.com/MusaedMusaedSadeqMusaedAl-Fareh225739/rag-reality-check/issues"
+
+[project.optional-dependencies]
+dense = ["numpy>=1.24"]
+dev = ["pytest>=7", "numpy>=1.24", "ruff>=0.6"]
+
+[project.scripts]
+ragcheck = "ragcheck.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ragcheck*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["ragcheck/site.py"]  # contains the HTML/CSS/JS template
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]  # long f-strings in the report templates are clearer unwrapped

@@ -1,0 +1,860 @@
+{"item_id": "06727102e577", "question": "Kan ik met behoud van een WW-uitkering een eigen bedrijf starten?", "term_overlap": 0.8, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "e237fc7e5017", "question": "Hoe hoog is mijn IOAZ-uitkering?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "b99ecbf53706", "question": "Kom ik in aanmerking voor een lerarenbeurs?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "1c2f53826114", "question": "Mag mijn verhuurder mij een tijdelijk huurcontract aanbieden?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "a1fe7d34b159", "question": "Hoe hoog is mijn IOAW-uitkering?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "a8280745414a", "question": "Welke regels gelden er voor dak- en thuisloze mensen in de bijstand?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "original"}
+{"item_id": "bbb8963f868e", "question": "Kan ik huurtoeslag krijgen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "517914c305a2", "question": "Vergoedt mijn zorgverzekering medicijnen tegen allergie?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "b3f8bc30bfc7", "question": "Waar vind ik informatie over zwanger zijn in Nederlandse Gebarentaal (NGT)?", "term_overlap": 0.8333, "longest_ngram": 7, "flagged": true, "variant": "original"}
+{"item_id": "6d990f3c93cd", "question": "Wanneer heb ik recht op een Ziektewet-uitkering?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "42a8e0aed721", "question": "Wanneer heb ik recht op een Ziektewet-uitkering in het buitenland?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "87cf7ca0ecab", "question": "Hoe hoog is mijn Ziektewet-uitkering?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "4eefed913d06", "question": "Waar vind ik informatie over de Ziektewet-uitkering in Nederlandse Gebarentaal (NGT)?", "term_overlap": 1.0, "longest_ngram": 7, "flagged": true, "variant": "original"}
+{"item_id": "ce9e82ba4880", "question": "Hoe kan ik als minderjarige gezag over mijn kind krijgen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "9b19cbea5b28", "question": "Wat kan ik doen als iemand mij met een rechtszaak het zwijgen wil opleggen (SLAPP)?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "4da3ecd6f9d5", "question": "Wanneer moet ik mijn kind aanmelden op de basisschool?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "be111b006fb6", "question": "Wanneer mag mijn kind naar de basisschool?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "1116a767290d", "question": "Krijg ik subsidie voor zonnepanelen?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "c9ef410ea442", "question": "Wat zijn de tarieven voor een paspoort of identiteitskaart als ik in het buitenland woon?", "term_overlap": 1.0, "longest_ngram": 6, "flagged": true, "variant": "original"}
+{"item_id": "9c930d895e63", "question": "Hoe lang is een paspoort of Nederlandse identiteitskaart geldig?", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "75ed0002797a", "question": "Wat kost een paspoort of identiteitskaart?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "c9f13d35cd64", "question": "Hoeveel betaal ik voor incassokosten?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "original"}
+{"item_id": "6fae3a4179a5", "question": "Hoe kan ik de hoogte van mijn WW-uitkering berekenen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "ef4adb237800", "question": "Hoe hoog is mijn Wajong-uitkering?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "c91b2c335b89", "question": "Hoe hoog is mijn AOW?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "fc525894a6c8", "question": "Hoe hoog is de Anw-uitkering?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "original"}
+{"item_id": "d51bc0bbd7db", "question": "Hoeveel geld moeten vve’s reserveren voor groot onderhoud?", "term_overlap": 0.8333, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "ae6620bdff70", "question": "Wat kan ik doen bij (vermoedens van) kindermishandeling?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "35a174cd197c", "question": "Hoe kan ik mijn mening geven over de politiek?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "0353d3631b17", "question": "Kan ik eten en drinken afhalen in mijn eigen beker of bakje?", "term_overlap": 0.8333, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "0129902ae1c6", "question": "Hoe vraag ik een Verklaring Omtrent het Gedrag (VOG) aan?", "term_overlap": 0.4, "longest_ngram": 2, "flagged": false, "variant": "original"}
+{"item_id": "4cab575864db", "question": "Hoe kan ik iemand anders vragen om voor mij te stemmen?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "6779d1e83d0b", "question": "Wat kost het om een zorgverzekering af te sluiten?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "b8205758b6ad", "question": "Betaal ik een eigen bijdrage voor ondersteuning uit de Wmo?", "term_overlap": 0.8, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "c7478fc91391", "question": "Hoeveel eigen bijdrage voor zorg uit de Wet langdurige zorg (Wlz) betaal ik?", "term_overlap": 0.625, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "8310d59b1e0d", "question": "Waar kan ik een klacht indienen over een overheidsinstantie?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "eb3b0c4ff251", "question": "Is ziekenvervoer opgenomen in het basispakket van de zorgverzekering?", "term_overlap": 0.75, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "cf46ecca7ee6", "question": "Welke medicijnen krijg ik vergoed?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "d30e3b7380d8", "question": "Waar kan ik stemmen op 17 maart 2027?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "d329a1eea330", "question": "Waar stem ik voor bij de waterschapsverkiezingen?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "original"}
+{"item_id": "cadf67737357", "question": "Heb ik een brevet nodig voor ballonvaren, zweefvliegen,  schermvliegen en deltavliegen?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "a9978df1e46b", "question": "Hoe lang mag mijn nachtdienst duren?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "e37900218de5", "question": "Welke invloed heeft het energielabel op de huurpunten van mijn woning?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "f31d3379d1ea", "question": "Welke verschillende soorten huurcontracten zijn er voor een woning?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "b55895e3279d", "question": "Mag ik met een pabodiploma lesgeven in het voortgezet onderwijs?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "f670fb823a36", "question": "Hoeveel partneralimentatie krijg of betaal ik?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "7ada4596e3d1", "question": "Hoe hoog zijn de boetes in Nederland?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "983d2d47dbbe", "question": "Welke eisen gelden er voor opslag van vuurwerk door bedrijven?", "term_overlap": 0.4, "longest_ngram": 3, "flagged": false, "variant": "original"}
+{"item_id": "63738fa0b96e", "question": "Heeft mijn kind een eigen paspoort of identiteitskaart nodig?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "9d59e4f7d269", "question": "Ik word ontslagen. Wat is de opzegtermijn van mijn werkgever?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "7968aabf6c04", "question": "Ik wil iemand ontslaan. Wat is mijn opzegtermijn?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "dd456bbe9c9c", "question": "Waar kan ik klachten over geluidsoverlast van vliegtuigen melden?", "term_overlap": 1.0, "longest_ngram": 6, "flagged": true, "variant": "original"}
+{"item_id": "d2bda3240820", "question": "Wat is de hoogte van het collegegeld op de hogeschool of de universiteit?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "cc46331298ff", "question": "Welk Cx-label heeft mijn drone?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "b623d61011ef", "question": "Kan ik als (startende) zelfstandige bedrijfskapitaal lenen of krijgen?", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "04b7c9594464", "question": "Ik word 18 jaar: maak een overzicht van wat je moet weten en regelen", "term_overlap": 0.8571, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "591eaf624f28", "question": "Welke boetes en straffen krijg ik voor het bezitten of afsteken van verboden vuurwerk?", "term_overlap": 1.0, "longest_ngram": 6, "flagged": true, "variant": "original"}
+{"item_id": "e8d1af17a0c6", "question": "Ik heb zorg nodig: maak een overzicht van wat u moet weten en regelen", "term_overlap": 1.0, "longest_ngram": 12, "flagged": true, "variant": "original"}
+{"item_id": "08031877accb", "question": "Waar kan ik melden dat informatie over reizen niet voor iedereen toegankelijk is?", "term_overlap": 0.8, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "90f7c3ad449d", "question": "Stoppen met mijn studie: maak een overzicht van wat je moet weten en regelen", "term_overlap": 0.1667, "longest_ngram": 2, "flagged": false, "variant": "original"}
+{"item_id": "0c5d60ae10d9", "question": "Krijg ik een vergoeding voor pleegzorg?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "2e05f554f960", "question": "Hoe vraag ik een gehandicaptenparkeerkaart aan?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "original"}
+{"item_id": "89ee69a61872", "question": "Krijg ik een tegemoetkoming als ik met gevaarlijke stoffen gewerkt heb en ziek ben?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "ccf6cdddf74c", "question": "Mag ik als vrijwilliger mensen vervoeren?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "55b947e7731e", "question": "Waar vraag ik een VISpas aan?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "50b06a6d41aa", "question": "Mag ik appen, bellen en naar muziek luisteren als ik op de weg rijd?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "original"}
+{"item_id": "9fad68f8169d", "question": "Buitenlandse partner naar Nederland halen: maak een overzicht van wat u moet weten en regelen", "term_overlap": 1.0, "longest_ngram": 12, "flagged": true, "variant": "original"}
+{"item_id": "3f65d5abef25", "question": "Naar Nederland komen voor werk: maak een overzicht van wat u moet weten en regelen", "term_overlap": 1.0, "longest_ngram": 10, "flagged": true, "variant": "original"}
+{"item_id": "a5f378b3755d", "question": "Wanneer betaal ik een eigen risico voor mijn zorg?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "d241a214e37b", "question": "Welke achternaam kan ik voor mijn kind kiezen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "18ae3253ad5e", "question": "Waar moet ik zijn met een klacht over jeugdhulp?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "7f580ae72adb", "question": "Waar moet ik aan denken als ik de voornaam voor mijn kind kies?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "original"}
+{"item_id": "b5c49269cc86", "question": "Mag ik mijn kind 2 achternamen geven?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "c783879cf5f4", "question": "Kind geboren in buitenland: hoe aangifte doen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "7e48074d66f2", "question": "Hoe kan ik een spelfout in de geboorteakte laten verbeteren?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "d77968f8fc8e", "question": "Hoe doe ik aangifte van een geboorte?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "138bb60663d3", "question": "Geboorte kind in vervoermiddel: waar aangifte doen?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "2656386779cc", "question": "Mijn partner heeft zorg nodig: maak een overzicht van wat u moet weten en regelen", "term_overlap": 1.0, "longest_ngram": 12, "flagged": true, "variant": "original"}
+{"item_id": "67560945e0c0", "question": "Mijn ouder heeft zorg nodig: maak een overzicht van wat u moet weten en regelen", "term_overlap": 1.0, "longest_ngram": 12, "flagged": true, "variant": "original"}
+{"item_id": "891c64ed2c0a", "question": "Kan ik met een zelftest mijn gezondheid testen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "8b340b6c3655", "question": "Waar vind ik informatie over de verkiezingen in Nederlandse Gebarentaal?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "260f25ca258a", "question": "Wanneer gaat mijn AOW in?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "194e357b2ffa", "question": "Wat staat er in het Financieel Jaarverslag van het Rijk (FJR)?", "term_overlap": 0.8, "longest_ngram": 7, "flagged": true, "variant": "original"}
+{"item_id": "648157c2928b", "question": "Zijn medische hulpmiddelen opgenomen in het basispakket?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "259403de7f8a", "question": "Krijg ik tandartskosten vergoed?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "8ab3b93ff6a0", "question": "Zijn fysiotherapie en oefentherapie opgenomen in het basispakket?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "9ace8a8329f5", "question": "Is een zorgverzekering verplicht?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "8ca584cfd97e", "question": "Heb ik (nog) recht op een WAO-uitkering?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "87ab6ba03f95", "question": "Veel gestelde vragen functiemix", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "f0e3d012b9d5", "question": "Hoe kan ik in Nederland lesgeven met een buitenlandse opleiding?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "d98fef8f9345", "question": "Hoe word ik schoolleider in het voortgezet onderwijs?", "term_overlap": 0.75, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "d6d667589a28", "question": "Wat doet de leerlingenraad in het onderwijs?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "2853e6346bbc", "question": "Kan ik zorg vanuit de Wet langdurige zorg (Wlz) ook thuis krijgen?", "term_overlap": 0.8571, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "609714a6da69", "question": "Kan ik een klacht indienen over de Raad voor de Kinderbescherming?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "85b531bb07b8", "question": "Moet ik als vreemdeling mijn verhuizing doorgeven aan de Immigratie- en Naturalisatiedienst?", "term_overlap": 0.8, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "ecb2dcbad5aa", "question": "Kan ik mijn buitenlandse straf uitzitten in Nederland?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "3cb899a3e99f", "question": "Hoe werkt (super)snelrecht?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "62ee403e539c", "question": "Kan ik als spermadonor of eiceldonor bezwaar maken tegen het doorgeven van mijn gegevens?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "c8ff82f27ab0", "question": "Hoe regelen basisscholen de schooltijden en lesuren?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "68281d0233fb", "question": "Hoe kan ik als Surinamer (oud-Nederlander) de Nederlandse nationaliteit terugkrijgen?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "00d295f57f86", "question": "Krijgen leerlingen met een handicap extra onderwijsvoorzieningen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "03085c03ba3b", "question": "Kan ik informatie opvragen uit het Nationaal Register Overledenen (NRO)?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "9e686be76933", "question": "Mogen asielzoekers vrijwilligerswerk doen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "f89dea245c44", "question": "Voor welke documenten kan ik terecht bij ambassades en consulaten in het buitenland?", "term_overlap": 1.0, "longest_ngram": 6, "flagged": true, "variant": "original"}
+{"item_id": "d95ccad41a3a", "question": "Krijg ik een vergoeding als ik tijdens mijn leven een orgaan doneer?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "730a449248f2", "question": "Hoe stel ik mijn lichaam na overlijden ter beschikking aan de wetenschap?", "term_overlap": 0.8333, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "bdb72d8fab5c", "question": "Wat moet ik weten als ik vuurwerk wil verkopen?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "ac0ea6f4ffc3", "question": "Mag ik worden ontslagen als ik ziek of arbeidsongeschikt ben?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "b89c70716d9d", "question": "Ik heb werk en ik ben langdurig ziek: maak een overzicht van wat u moet weten en regelen", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "f0cd04817ffa", "question": "Wat is de minimumsnelheid voor wegverkeer?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "637dff4b2936", "question": "Wat zijn verkeersregelaars en verkeersbrigadiers?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "dff397eb4aed", "question": "Waar mag ik met een gehandicaptenparkeerkaart parkeren?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "788f6388417e", "question": "Moet mijn kind in de auto in een kinderzitje?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "376bbe32f4af", "question": "Hoe kan ik mijn verhuizing doorgeven aan de gemeente?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "bcd504c84ec4", "question": "Wanneer ben ik mantelzorger?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "576541b42806", "question": "Wat is een leerbaan?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "d92a7c89ee45", "question": "Hoeveel leerlingen mogen er in een klaslokaal zitten?", "term_overlap": 0.4, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "561a02806613", "question": "Wie houdt toezicht op de leerplicht?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "0245d921fdcc", "question": "Wat moet ik als zorgaanbieder regelen om te voldoen aan de Wet kwaliteit, klachten en geschillen zorg (Wkkgz)?", "term_overlap": 1.0, "longest_ngram": 7, "flagged": true, "variant": "original"}
+{"item_id": "57cf875af9fc", "question": "Wanneer ontvang ik een diploma of getuigschrift?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "4ac571e2070b", "question": "Wat heb ik nodig als ik mijn medicijnen meeneem op reis?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "8edcaa4b403d", "question": "Waar kan ik opvragen of een overleden familielid een testament had?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "ec06eb568d0f", "question": "Hoe kan ik een klacht indienen over postbezorging?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "fc7f8668299c", "question": "Wat moet ik doen als ik een klacht heb over een luchtvaartmaatschappij?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "bd9eb26ec0e7", "question": "Krijg ik hulp als ik ga vliegen met mijn beperkte mobiliteit?", "term_overlap": 0.8, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "aca5fe2e6527", "question": "Krijg ik subsidie voor een warmtepomp?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "f530d48c0a6c", "question": "Betaal ik btw over mijn energierekening?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "02bbbc50dd00", "question": "Kan ik als slachtoffer rechtsbijstand krijgen?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "7c6f9d3f9f1c", "question": "Hoe kan ik een klacht indienen over mijn advocaat?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "9aaf10d6d0bd", "question": "Overlijden: maak een overzicht van wat u moet weten en regelen", "term_overlap": 1.0, "longest_ngram": 11, "flagged": true, "variant": "original"}
+{"item_id": "14306cf48859", "question": "Wat zijn mijn rechten en plichten als ik word aangehouden voor een strafbaar feit?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "b5408e8bf5a6", "question": "Hoe vergroot ik de veiligheid van mijn bedrijf?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "a00e40002f40", "question": "Waar kan ik als prostituee onveilige werkomstandigheden melden?", "term_overlap": 0.75, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "d03f1fbf0229", "question": "Wat is het verschil tussen een paspoort en een identiteitskaart?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "63e8da16e359", "question": "Waar kan ik een paspoort of ID-kaart aanvragen als ik in het buitenland woon?", "term_overlap": 1.0, "longest_ngram": 6, "flagged": true, "variant": "original"}
+{"item_id": "3b3ace798aa9", "question": "Wat kan ik doen als ik slachtoffer ben van doxing?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "75d637f4c6da", "question": "Hoe weet ik of het gehalte aan goud, zilver of platina in een artikel klopt?", "term_overlap": 0.8571, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "42efcd13f0d8", "question": "Waar kan ik mijn elektrische auto opladen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "c528136c56fb", "question": "Wie mogen archeologisch vooronderzoek of een opgraving doen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "2fffd078d570", "question": "Waar kan ik melding maken van afbeeldingen van kinderporno op internet?", "term_overlap": 0.8, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "7d4ed3c5ebc5", "question": "Kan ik subsidie krijgen voor het isoleren van mijn huis?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "44f99543feb7", "question": "Wat gebeurt er tijdens een NAVO-top?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "14f139bf8f5c", "question": "Wat moet ik doen als ik word ontslagen?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "24cf56c32117", "question": "Hoe kan ik ontslag nemen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "ebc6e6c6d096", "question": "Kan ik het contract met mijn werknemer per direct opzeggen?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "9a7d0fd195b8", "question": "Wanneer mag ik op staande voet worden ontslagen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "a9de66dda918", "question": "Wat moet ik doen als ik een werknemer wil ontslaan?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "42bb7a1b3702", "question": "Kunnen werkgevers subsidie krijgen als zij een leerplaats aanbieden?", "term_overlap": 1.0, "longest_ngram": 7, "flagged": true, "variant": "original"}
+{"item_id": "44eb305e4253", "question": "Welke zorgaanbieders hebben een jaarverantwoordingsplicht?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "3be7b24c2360", "question": "Wat betekent de Dienstenrichtlijn voor overheden?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "e3231038b660", "question": "Wat kan ik doen als de bank mijn aanvraag voor een zakelijke betaalrekening voor mijn bedrijf afwijst?", "term_overlap": 0.7143, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "6526c227846f", "question": "Welke informatie verstrekt de kinderopvang als mijn kind naar de basisschool gaat?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "960716e3292a", "question": "Welke manieren zijn er om mijn geregistreerd partnerschap te beëindigen?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "0460ec164896", "question": "Wanneer mag ik het Fries gebruiken?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "a502c53f9037", "question": "Hoe vraag ik een scheiding aan?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "original"}
+{"item_id": "673e7596d3a8", "question": "Hoe kan ik een kinderopvang starten?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "a4d3e85918aa", "question": "Is er een aangepaste doorstroomtoets voor kinderen met een beperking?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "0eadbb034a97", "question": "Wanneer heb ik een Amerikaans identificatienummer (SSN/TIN) nodig bij mijn belastingaangifte?", "term_overlap": 1.0, "longest_ngram": 6, "flagged": true, "variant": "original"}
+{"item_id": "92a33184e844", "question": "Mijn leerling dreigt te radicaliseren. Waar kan ik hulp of informatie krijgen?", "term_overlap": 0.8333, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "a1e584c1684d", "question": "Wat verdien ik als leraar in het primair onderwijs?", "term_overlap": 0.75, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "2dc55769c9fe", "question": "Wat kan ik na een associate degree opleiding doen?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "48302c854f56", "question": "Zijn de gegevens van mijn kind veilig bij digitale uitwisseling tussen gemeente en jeugdbescherming?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "5d07492a70f2", "question": "Wat is er wettelijk geregeld voor de rijtijden en rusttijden bij wegvervoer?", "term_overlap": 0.4, "longest_ngram": 3, "flagged": false, "variant": "original"}
+{"item_id": "9fd7bd9c9758", "question": "Wat kan ik doen als mijn kind naar het buitenland is ontvoerd?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "d70f9c480f08", "question": "Ik ben slachtoffer van identiteitsfraude. Wat kan ik doen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "70113a9ae17c", "question": "Hoe kan ik identiteitsfraude voorkomen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "b0f28b12ddef", "question": "Wie  vergoedt de hulp bij psychische problemen van mijn kind?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "e78c2b3b50eb", "question": "Hoe herken ik ouderenmishandeling?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "3ac57c3e336d", "question": "Waar vind ik hulp voor een soepele overgang van mijn patiënten tussen ziekenhuis, tijdelijk verblijf of thuis?", "term_overlap": 0.4444, "longest_ngram": 2, "flagged": false, "variant": "original"}
+{"item_id": "5ad5cc1d9e73", "question": "Wat kan ik doen als (ik vermoed dat) mijn bewindvoerder, curator of mentor onbetrouwbaar is?", "term_overlap": 0.6667, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "2d0b7f5d863c", "question": "Wat bespreek ik met de behandelaar over de cosmetische ingreep?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "e1cff994f91e", "question": "Kan ik een cosmetische ingreep in het buitenland laten doen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "57f7aae1d04c", "question": "Mag ik een reclamebord langs de weg plaatsen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "e28b83c43fe1", "question": "Wat is een belastingverdrag?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "7dcc19210158", "question": "Waar komt het geld voor de opvang van asielzoekers vandaan?", "term_overlap": 0.8, "longest_ngram": 7, "flagged": true, "variant": "original"}
+{"item_id": "de2063147295", "question": "Gaan kinderen van asielzoekers naar school?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "6299c82f9cb3", "question": "Hoe blijf ik als fietser uit de dode hoek van een vrachtwagen?", "term_overlap": 1.0, "longest_ngram": 7, "flagged": true, "variant": "original"}
+{"item_id": "0e00ffbfb31a", "question": "Hoe is Nederland voorbereid op een kernongeval in het buitenland?", "term_overlap": 1.0, "longest_ngram": 7, "flagged": true, "variant": "original"}
+{"item_id": "6220a04cd347", "question": "Studeren: maak een overzicht van wat je moet weten en regelen", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "b52b0aa9ba5a", "question": "Wat is het systeem eCall in mijn auto?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "c0fc9e5f297d", "question": "Zijn mijn nummer en plaats bekend als ik alarmnummer 112 mobiel bel?", "term_overlap": 0.5714, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "7b648d070595", "question": "Wat is het verschil tussen een sociale huurwoning, een middenhuurwoning en een huurwoning in de vrije sector?", "term_overlap": 0.8333, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "7243dc183a44", "question": "Wat is CE-markering voor bouwproducten?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "510edcd016cc", "question": "Wat is het maximale bedrag aan hypotheek voor Nationale Hypotheek Garantie (NHG)?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "ec637ed2f241", "question": "Wanneer moet ik mijn autoverlichting gebruiken?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "df5e9d42c7a2", "question": "Hoe wordt de uitslag vastgesteld van de verkiezingen voor de Provinciale Staten en de waterschappen?", "term_overlap": 0.8333, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "f24774f8ef31", "question": "Stempas kwijt of niet ontvangen. Wat nu?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "2c6e6c885d9c", "question": "Mag een website ongevraagd cookies plaatsen?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "ddedff2a2843", "question": "Hoe meld ik me aan voor een opleiding aan de hogeschool (hbo) of universiteit?", "term_overlap": 1.0, "longest_ngram": 10, "flagged": true, "variant": "original"}
+{"item_id": "2d326c3b94c8", "question": "Uw kind gaat naar de basisschool: maak een overzicht van wat u moet weten en regelen", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "ecf3a09f1faa", "question": "Een woning verhuren: maak een overzicht van wat u moet weten en regelen", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "4dd9fac2097a", "question": "Hoe meld ik mij aan voor een mbo-opleiding?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "b867ebc5a535", "question": "Welke kosten voor huur en zorgverzekering mag ik inhouden op het minimumloon van mijn werknemer?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "original"}
+{"item_id": "bc04f41c4c96", "question": "Wat moet ik doen als ik schulden erf?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "44ba77b2b148", "question": "Waar kan ik medicijnen kopen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "b4e2f541ea27", "question": "Hoe controleer ik voor welke medicijnen ik een recept nodig heb?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "281c83625798", "question": "Wat zijn de voordelen als ik receptmedicijnen via mijn arts en apotheek krijg?", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "e7d1886de6e9", "question": "Mag een arts een medicijn voorschrijven dat niet voor mijn ziekte is?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "de6489afa94e", "question": "Hoe kom ik als huiseigenaar aan een energielabel voor mijn woning?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "original"}
+{"item_id": "befab1f9e295", "question": "Wat moet ik doen als ik een kentekenplaat kwijt ben of als deze is gestolen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "b08c764f0bb9", "question": "Kan mijn vereniging toestemming krijgen om vuurwerk af te steken?", "term_overlap": 0.8333, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "451472af7696", "question": "Naar een verpleeghuis verhuizen: maak een overzicht van wat u moet weten en regelen", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "original"}
+{"item_id": "e9337a2fdc40", "question": "Wat is een cao?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "03222ed47a83", "question": "Wat moet ik regelen als ik in Nederland kom wonen?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "22d34e213e4f", "question": "Mag ik folie of coating aanbrengen op mijn autoruiten?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "e07e958695bb", "question": "Krijg ik een vergoeding bij doorverkoop van mijn kunstwerk?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "8489019c8278", "question": "Mag ik teksten, muziek of foto's van anderen gebruiken?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "10c310b169a7", "question": "Hoe vraag ik octrooi (patent) aan?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "original"}
+{"item_id": "dad54b5c1a2d", "question": "Wat gebeurt er als ik een boete krijg voor een verkeersovertreding of snelheidsovertreding?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "original"}
+{"item_id": "368641ee7303", "question": "Trouwen: maak een overzicht van wat u moet weten en regelen", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "b6ab17210d7f", "question": "Samenwonen: maak een overzicht van wat u moet weten en regelen", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "8b6446d9eb61", "question": "Samenlevingscontract afsluiten: maak een overzicht van wat u moet weten en regelen", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "original"}
+{"item_id": "8625325aa8f2", "question": "Kan ik als taxichauffeur een boete krijgen als ik zonder chauffeurskaart of vergunning taxidiensten aanbied?", "term_overlap": 0.7143, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "7bb0c39a3d60", "question": "Kan ik subsidie krijgen om asbest te verwijderen?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "a886cf3dbb3b", "question": "Wat moet ik doen als ik een geelpoothoornaar zie?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "original"}
+{"item_id": "06727102e577::ablation", "question": "Kan ik met behoud van een een eigen bedrijf?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "e237fc7e5017::ablation", "question": "Hoe hoog is mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "b99ecbf53706::ablation", "question": "Kom ik in voor een?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "1c2f53826114::ablation", "question": "Mag mijn mij een tijdelijk huurcontract?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "a1fe7d34b159::ablation", "question": "Hoe hoog is mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "a8280745414a::ablation", "question": "Welke regels gelden er voor dak- en mensen in de?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "bbb8963f868e::ablation", "question": "Kan ik?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "517914c305a2::ablation", "question": "mijn zorgverzekering medicijnen tegen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "b3f8bc30bfc7::ablation", "question": "Waar vind ik informatie over zijn in Nederlandse Gebarentaal?", "term_overlap": 0.75, "longest_ngram": 4, "flagged": true, "variant": "ablation"}
+{"item_id": "6d990f3c93cd::ablation", "question": "Wanneer heb ik op een?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "42a8e0aed721::ablation", "question": "Wanneer heb ik recht op een in het?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "87cf7ca0ecab::ablation", "question": "Hoe hoog is mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "4eefed913d06::ablation", "question": "Waar vind ik informatie over de in Nederlandse Gebarentaal?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "ce9e82ba4880::ablation", "question": "Hoe kan ik als over mijn kind krijgen?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "9b19cbea5b28::ablation", "question": "Wat kan ik doen als iemand mij met een rechtszaak het wil opleggen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "4da3ecd6f9d5::ablation", "question": "Wanneer moet ik mijn kind op de?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "be111b006fb6::ablation", "question": "Wanneer mag mijn naar de?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "1116a767290d::ablation", "question": "Krijg ik voor?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "c9ef410ea442::ablation", "question": "Wat zijn de voor een paspoort of identiteitskaart als ik in het buitenland?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "ablation"}
+{"item_id": "9c930d895e63::ablation", "question": "Hoe lang is een of Nederlandse geldig?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "75ed0002797a::ablation", "question": "Wat kost een of?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "c9f13d35cd64::ablation", "question": "Hoeveel betaal ik voor?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "6fae3a4179a5::ablation", "question": "Hoe kan ik de hoogte van mijn?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "ef4adb237800::ablation", "question": "Hoe hoog is mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "c91b2c335b89::ablation", "question": "Hoe is mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "fc525894a6c8::ablation", "question": "Hoe hoog is de?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "d51bc0bbd7db::ablation", "question": "Hoeveel geld moeten vve’s voor groot?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "ae6620bdff70::ablation", "question": "Wat kan ik doen bij van)?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "35a174cd197c::ablation", "question": "Hoe kan ik mijn geven over de?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "0353d3631b17::ablation", "question": "Kan ik eten en drinken afhalen in mijn eigen of?", "term_overlap": 0.75, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "0129902ae1c6::ablation", "question": "Hoe vraag ik een Omtrent het Gedrag aan?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "4cab575864db::ablation", "question": "Hoe kan ik iemand vragen om voor mij te?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "ablation"}
+{"item_id": "6779d1e83d0b::ablation", "question": "Wat het om een af te sluiten?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "b8205758b6ad::ablation", "question": "Betaal ik een eigen bijdrage voor uit de?", "term_overlap": 0.6667, "longest_ngram": 4, "flagged": true, "variant": "ablation"}
+{"item_id": "c7478fc91391::ablation", "question": "Hoeveel eigen voor zorg uit de Wet zorg (Wlz) betaal ik?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "8310d59b1e0d::ablation", "question": "Waar kan ik een klacht over een?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "ablation"}
+{"item_id": "eb3b0c4ff251::ablation", "question": "Is opgenomen in het van de zorgverzekering?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "ablation"}
+{"item_id": "cf46ecca7ee6::ablation", "question": "Welke krijg ik?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "d30e3b7380d8::ablation", "question": "Waar kan ik stemmen op 2027?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "d329a1eea330::ablation", "question": "Waar stem ik voor bij de?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "cadf67737357::ablation", "question": "Heb ik een brevet nodig voor ballonvaren, en deltavliegen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "a9978df1e46b::ablation", "question": "Hoe lang mag mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "e37900218de5::ablation", "question": "Welke invloed heeft het op de van mijn woning?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "f31d3379d1ea::ablation", "question": "Welke verschillende zijn er voor een woning?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "b55895e3279d::ablation", "question": "Mag ik met een in het voortgezet onderwijs?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "f670fb823a36::ablation", "question": "Hoeveel krijg of betaal ik?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "7ada4596e3d1::ablation", "question": "Hoe zijn de in Nederland?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "983d2d47dbbe::ablation", "question": "Welke eisen gelden er voor van door bedrijven?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "63738fa0b96e::ablation", "question": "Heeft mijn kind een eigen of nodig?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "9d59e4f7d269::ablation", "question": "Ik word Wat is de van mijn werkgever?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "7968aabf6c04::ablation", "question": "Ik wil iemand Wat is mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "dd456bbe9c9c::ablation", "question": "Waar kan ik klachten over van melden?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "d2bda3240820::ablation", "question": "Wat is de hoogte van het op de of de universiteit?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "ablation"}
+{"item_id": "cc46331298ff::ablation", "question": "Welk heeft mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "b623d61011ef::ablation", "question": "Kan ik als zelfstandige lenen of krijgen?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "04b7c9594464::ablation", "question": "Ik 18 jaar: een overzicht van wat je moet weten en regelen?", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "591eaf624f28::ablation", "question": "Welke boetes en krijg ik voor het of afsteken van verboden vuurwerk?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "e8d1af17a0c6::ablation", "question": "Ik heb zorg nodig: een van wat u moet weten en regelen?", "term_overlap": 1.0, "longest_ngram": 7, "flagged": true, "variant": "ablation"}
+{"item_id": "08031877accb::ablation", "question": "Waar kan ik melden dat informatie over reizen niet voor is?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "90f7c3ad449d::ablation", "question": "met mijn studie: maak een overzicht van wat je moet weten en regelen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "0c5d60ae10d9::ablation", "question": "Krijg ik een voor?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "2e05f554f960::ablation", "question": "Hoe vraag ik een aan?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "89ee69a61872::ablation", "question": "Krijg ik een als ik met gevaarlijke gewerkt heb en ziek ben?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "ccf6cdddf74c::ablation", "question": "Mag ik als mensen?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "55b947e7731e::ablation", "question": "Waar ik een aan?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "50b06a6d41aa::ablation", "question": "Mag ik appen, bellen en naar als ik op de weg rijd?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "9fad68f8169d::ablation", "question": "partner naar Nederland maak een overzicht van wat u moet weten en regelen?", "term_overlap": 1.0, "longest_ngram": 10, "flagged": true, "variant": "ablation"}
+{"item_id": "3f65d5abef25::ablation", "question": "Naar Nederland komen voor werk: een van wat u moet weten en regelen?", "term_overlap": 1.0, "longest_ngram": 7, "flagged": true, "variant": "ablation"}
+{"item_id": "a5f378b3755d::ablation", "question": "Wanneer betaal ik een voor mijn zorg?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "d241a214e37b::ablation", "question": "Welke kan ik voor mijn kind?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "18ae3253ad5e::ablation", "question": "Waar moet ik zijn met een over?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "7f580ae72adb::ablation", "question": "Waar moet ik aan denken als ik de voor mijn kies?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "b5c49269cc86::ablation", "question": "Mag ik mijn 2 geven?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "c783879cf5f4::ablation", "question": "Kind in buitenland: hoe doen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "7e48074d66f2::ablation", "question": "Hoe kan ik een in de laten verbeteren?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "d77968f8fc8e::ablation", "question": "Hoe doe ik van een?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "138bb60663d3::ablation", "question": "kind in waar aangifte doen?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "2656386779cc::ablation", "question": "Mijn heeft zorg nodig: een overzicht van wat u moet weten en regelen?", "term_overlap": 1.0, "longest_ngram": 9, "flagged": true, "variant": "ablation"}
+{"item_id": "67560945e0c0::ablation", "question": "Mijn ouder heeft zorg nodig: een van wat u moet weten en regelen?", "term_overlap": 1.0, "longest_ngram": 7, "flagged": true, "variant": "ablation"}
+{"item_id": "891c64ed2c0a::ablation", "question": "Kan ik met een mijn gezondheid?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "8b340b6c3655::ablation", "question": "Waar vind ik informatie over de in Nederlandse?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "260f25ca258a::ablation", "question": "Wanneer gaat mijn in?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "194e357b2ffa::ablation", "question": "Wat staat er in het Financieel van het Rijk?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "648157c2928b::ablation", "question": "Zijn medische in het basispakket?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "ablation"}
+{"item_id": "259403de7f8a::ablation", "question": "Krijg ik tandartskosten?", "term_overlap": 0.0, "longest_ngram": 0, "flagged": false, "variant": "ablation"}
+{"item_id": "8ab3b93ff6a0::ablation", "question": "Zijn en opgenomen in het basispakket?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "ablation"}
+{"item_id": "9ace8a8329f5::ablation", "question": "Is een?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "8ca584cfd97e::ablation", "question": "Heb ik (nog) op een?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "87ab6ba03f95::ablation", "question": "Veel gestelde vragen?", "term_overlap": 0.0, "longest_ngram": 0, "flagged": false, "variant": "ablation"}
+{"item_id": "f0e3d012b9d5::ablation", "question": "Hoe kan ik in Nederland met een opleiding?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "d98fef8f9345::ablation", "question": "Hoe word ik in het onderwijs?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "d6d667589a28::ablation", "question": "Wat doet de in het?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "2853e6346bbc::ablation", "question": "Kan ik zorg vanuit de Wet zorg ook thuis krijgen?", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "609714a6da69::ablation", "question": "Kan ik een klacht indienen over de voor de?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "ablation"}
+{"item_id": "85b531bb07b8::ablation", "question": "Moet ik als vreemdeling mijn doorgeven aan de Immigratie- en?", "term_overlap": 0.6667, "longest_ngram": 4, "flagged": true, "variant": "ablation"}
+{"item_id": "ecb2dcbad5aa::ablation", "question": "Kan ik mijn buitenlandse in Nederland?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "3cb899a3e99f::ablation", "question": "Hoe werkt (super)snelrecht?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "62ee403e539c::ablation", "question": "Kan ik als of bezwaar maken tegen het doorgeven van mijn gegevens?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "c8ff82f27ab0::ablation", "question": "Hoe regelen basisscholen de en?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "68281d0233fb::ablation", "question": "Hoe kan ik als de Nederlandse nationaliteit terugkrijgen?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "ablation"}
+{"item_id": "00d295f57f86::ablation", "question": "Krijgen leerlingen met een extra?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "03085c03ba3b::ablation", "question": "Kan ik informatie opvragen uit het Nationaal Register?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "9e686be76933::ablation", "question": "Mogen doen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "f89dea245c44::ablation", "question": "Voor welke documenten kan ik terecht bij en in het buitenland?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "d95ccad41a3a::ablation", "question": "Krijg ik een vergoeding als ik mijn een orgaan doneer?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "730a449248f2::ablation", "question": "Hoe stel ik mijn na overlijden ter beschikking aan de?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "bdb72d8fab5c::ablation", "question": "Wat moet ik weten als ik wil?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "ac0ea6f4ffc3::ablation", "question": "Mag ik worden als ik ziek of ben?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "b89c70716d9d::ablation", "question": "Ik heb werk en ik ben maak een overzicht van wat u moet weten en regelen?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "ablation"}
+{"item_id": "f0cd04817ffa::ablation", "question": "Wat is de voor?", "term_overlap": 0.0, "longest_ngram": 3, "flagged": false, "variant": "ablation"}
+{"item_id": "637dff4b2936::ablation", "question": "Wat zijn en?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "dff397eb4aed::ablation", "question": "Waar mag ik met een?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "788f6388417e::ablation", "question": "Moet mijn kind in de in een?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "376bbe32f4af::ablation", "question": "Hoe kan ik mijn aan de gemeente?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "bcd504c84ec4::ablation", "question": "Wanneer ben ik?", "term_overlap": 0.0, "longest_ngram": 0, "flagged": false, "variant": "ablation"}
+{"item_id": "576541b42806::ablation", "question": "Wat is een?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "d92a7c89ee45::ablation", "question": "mogen er in een klaslokaal zitten?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "561a02806613::ablation", "question": "Wie houdt op de?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "0245d921fdcc::ablation", "question": "Wat moet ik als zorgaanbieder regelen om te voldoen aan de Wet kwaliteit, klachten en zorg?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "ablation"}
+{"item_id": "57cf875af9fc::ablation", "question": "Wanneer ontvang ik een of?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "4ac571e2070b::ablation", "question": "Wat heb ik nodig als ik mijn meeneem op?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "8edcaa4b403d::ablation", "question": "Waar kan ik opvragen of een familielid een had?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "ablation"}
+{"item_id": "ec06eb568d0f::ablation", "question": "Hoe kan ik een klacht over?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "fc7f8668299c::ablation", "question": "Wat moet ik doen als ik een heb over een?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "bd9eb26ec0e7::ablation", "question": "Krijg ik hulp als ik ga met mijn beperkte?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "aca5fe2e6527::ablation", "question": "Krijg ik voor een?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "f530d48c0a6c::ablation", "question": "Betaal ik over mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "02bbbc50dd00::ablation", "question": "Kan ik als krijgen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "7c6f9d3f9f1c::ablation", "question": "Hoe kan ik een klacht over mijn?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "9aaf10d6d0bd::ablation", "question": "een overzicht van wat u moet weten en regelen?", "term_overlap": 1.0, "longest_ngram": 9, "flagged": true, "variant": "ablation"}
+{"item_id": "14306cf48859::ablation", "question": "Wat zijn mijn rechten en plichten als ik word voor een strafbaar?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "b5408e8bf5a6::ablation", "question": "Hoe vergroot ik de van mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "a00e40002f40::ablation", "question": "Waar kan ik als onveilige melden?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "d03f1fbf0229::ablation", "question": "Wat is het verschil tussen een en een?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "63e8da16e359::ablation", "question": "Waar kan ik een paspoort of aanvragen als ik in het buitenland?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "ablation"}
+{"item_id": "3b3ace798aa9::ablation", "question": "Wat kan ik doen als ik ben van?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "75d637f4c6da::ablation", "question": "Hoe weet ik of het gehalte aan goud, of in een artikel klopt?", "term_overlap": 0.8, "longest_ngram": 4, "flagged": true, "variant": "ablation"}
+{"item_id": "42efcd13f0d8::ablation", "question": "Waar kan ik mijn auto?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "c528136c56fb::ablation", "question": "Wie mogen archeologisch of een doen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "2fffd078d570::ablation", "question": "Waar kan ik melding maken van van op internet?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "7d4ed3c5ebc5::ablation", "question": "Kan ik krijgen voor het van mijn huis?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "44f99543feb7::ablation", "question": "Wat er tijdens een?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "14f139bf8f5c::ablation", "question": "Wat moet ik doen als ik word?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "24cf56c32117::ablation", "question": "Hoe kan ik?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "ebc6e6c6d096::ablation", "question": "Kan ik het contract met mijn werknemer per?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "9a7d0fd195b8::ablation", "question": "Wanneer mag ik op worden ontslagen?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "a9de66dda918::ablation", "question": "Wat moet ik doen als ik een wil?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "42bb7a1b3702::ablation", "question": "Kunnen werkgevers subsidie krijgen als zij een?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "ablation"}
+{"item_id": "44eb305e4253::ablation", "question": "Welke hebben een?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "3be7b24c2360::ablation", "question": "Wat betekent de voor?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "e3231038b660::ablation", "question": "Wat kan ik doen als de bank mijn aanvraag voor een voor mijn bedrijf afwijst?", "term_overlap": 0.6, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "6526c227846f::ablation", "question": "Welke informatie verstrekt de als mijn kind naar de gaat?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "960716e3292a::ablation", "question": "Welke manieren zijn er om mijn geregistreerd te?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "0460ec164896::ablation", "question": "Wanneer mag ik het?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "a502c53f9037::ablation", "question": "Hoe vraag ik een aan?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "673e7596d3a8::ablation", "question": "Hoe kan ik een?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "a4d3e85918aa::ablation", "question": "Is er een voor kinderen met een beperking?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "0eadbb034a97::ablation", "question": "Wanneer heb ik een (SSN/TIN) nodig bij mijn belastingaangifte?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "92a33184e844::ablation", "question": "Mijn dreigt te Waar kan ik hulp of informatie krijgen?", "term_overlap": 0.75, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "a1e584c1684d::ablation", "question": "Wat verdien ik als in het onderwijs?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "ablation"}
+{"item_id": "2dc55769c9fe::ablation", "question": "Wat kan ik na een opleiding doen?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "48302c854f56::ablation", "question": "Zijn de gegevens van mijn kind veilig bij digitale tussen gemeente en?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "5d07492a70f2::ablation", "question": "Wat is er wettelijk geregeld voor de en bij wegvervoer?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "9fd7bd9c9758::ablation", "question": "Wat kan ik doen als mijn kind naar het is?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "d70f9c480f08::ablation", "question": "Ik ben van Wat kan ik doen?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "70113a9ae17c::ablation", "question": "Hoe kan ik?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "b0f28b12ddef::ablation", "question": "Wie de hulp bij psychische problemen van mijn kind?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "e78c2b3b50eb::ablation", "question": "Hoe herken ik?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "3ac57c3e336d::ablation", "question": "Waar vind ik hulp voor een soepele overgang van mijn tussen ziekenhuis, tijdelijk of thuis?", "term_overlap": 0.2857, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "5ad5cc1d9e73::ablation", "question": "Wat kan ik doen als (ik vermoed dat) mijn curator of onbetrouwbaar is?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "2d0b7f5d863c::ablation", "question": "Wat bespreek ik met de over de ingreep?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "ablation"}
+{"item_id": "e1cff994f91e::ablation", "question": "Kan ik een in het buitenland laten doen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "57f7aae1d04c::ablation", "question": "Mag ik een langs de plaatsen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "e28b83c43fe1::ablation", "question": "Wat is een?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "7dcc19210158::ablation", "question": "Waar komt het geld voor de van vandaan?", "term_overlap": 0.6667, "longest_ngram": 4, "flagged": true, "variant": "ablation"}
+{"item_id": "de2063147295::ablation", "question": "Gaan kinderen van naar?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "6299c82f9cb3::ablation", "question": "Hoe blijf ik als uit de dode van een vrachtwagen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "0e00ffbfb31a::ablation", "question": "Hoe is Nederland op een in het buitenland?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "6220a04cd347::ablation", "question": "een overzicht van wat je moet weten en regelen?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "b52b0aa9ba5a::ablation", "question": "Wat is het in mijn auto?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "c0fc9e5f297d::ablation", "question": "Zijn mijn en plaats bekend als ik alarmnummer mobiel bel?", "term_overlap": 0.4, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "7b648d070595::ablation", "question": "Wat is het verschil tussen een sociale huurwoning, een en een huurwoning in de vrije?", "term_overlap": 0.75, "longest_ngram": 4, "flagged": true, "variant": "ablation"}
+{"item_id": "7243dc183a44::ablation", "question": "Wat is voor?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "510edcd016cc::ablation", "question": "Wat is het maximale bedrag aan hypotheek voor Nationale Hypotheek?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "ec637ed2f241::ablation", "question": "Wanneer moet ik mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "df5e9d42c7a2::ablation", "question": "Hoe wordt de vastgesteld van de verkiezingen voor de Provinciale Staten en de?", "term_overlap": 0.75, "longest_ngram": 5, "flagged": true, "variant": "ablation"}
+{"item_id": "f24774f8ef31::ablation", "question": "of niet ontvangen. Wat nu?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "2c6e6c885d9c::ablation", "question": "Mag een website ongevraagd?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "ddedff2a2843::ablation", "question": "Hoe meld ik me aan voor een opleiding aan de of universiteit?", "term_overlap": 1.0, "longest_ngram": 6, "flagged": true, "variant": "ablation"}
+{"item_id": "2d326c3b94c8::ablation", "question": "Uw kind gaat naar de een overzicht van wat u moet weten en regelen?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "ablation"}
+{"item_id": "ecf3a09f1faa::ablation", "question": "Een woning een overzicht van wat u moet weten en regelen?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "ablation"}
+{"item_id": "4dd9fac2097a::ablation", "question": "Hoe ik mij aan voor een?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "b867ebc5a535::ablation", "question": "Welke kosten voor huur en zorgverzekering mag ik op het van mijn werknemer?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "bc04f41c4c96::ablation", "question": "Wat moet ik doen als ik erf?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "44ba77b2b148::ablation", "question": "Waar kan ik?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "b4e2f541ea27::ablation", "question": "Hoe ik voor welke medicijnen ik een nodig heb?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "281c83625798::ablation", "question": "Wat zijn de voordelen als ik via mijn arts en krijg?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "e7d1886de6e9::ablation", "question": "Mag een arts een medicijn dat niet voor mijn is?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "de6489afa94e::ablation", "question": "Hoe kom ik als huiseigenaar aan een voor mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "befab1f9e295::ablation", "question": "Wat moet ik doen als ik een kwijt ben of als deze is?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "ablation"}
+{"item_id": "b08c764f0bb9::ablation", "question": "Kan mijn vereniging toestemming krijgen om af te?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "451472af7696::ablation", "question": "Naar een maak een overzicht van wat u moet weten en regelen?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "ablation"}
+{"item_id": "e9337a2fdc40::ablation", "question": "Wat is een?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "03222ed47a83::ablation", "question": "Wat moet ik regelen als ik in kom?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "ablation"}
+{"item_id": "22d34e213e4f::ablation", "question": "Mag ik folie of coating aanbrengen op mijn?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "e07e958695bb::ablation", "question": "Krijg ik een vergoeding bij van mijn?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "8489019c8278::ablation", "question": "Mag ik teksten, of foto's van gebruiken?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "10c310b169a7::ablation", "question": "Hoe vraag ik aan?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "ablation"}
+{"item_id": "dad54b5c1a2d::ablation", "question": "Wat gebeurt er als ik een boete krijg voor een of snelheidsovertreding?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "368641ee7303::ablation", "question": "een overzicht van wat u moet weten en regelen?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "b6ab17210d7f::ablation", "question": "een overzicht van wat u moet weten en regelen?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "8b6446d9eb61::ablation", "question": "maak een overzicht van wat u moet weten en regelen?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "ablation"}
+{"item_id": "8625325aa8f2::ablation", "question": "Kan ik als taxichauffeur een boete krijgen als ik zonder of vergunning aanbied?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "ablation"}
+{"item_id": "7bb0c39a3d60::ablation", "question": "Kan ik subsidie krijgen om te?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "a886cf3dbb3b::ablation", "question": "Wat moet ik als ik een zie?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "ablation"}
+{"item_id": "06727102e577::reworded", "question": "Is het mogelijk om een onderneming op te richten terwijl ik een WW-uitkering ontvang?", "term_overlap": 0.2, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "e237fc7e5017::reworded", "question": "Wat is de hoogte van mijn IOAZ-betaling?", "term_overlap": 0.5, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "b99ecbf53706::reworded", "question": "Kan ik een lerarenbeurs krijgen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "1c2f53826114::reworded", "question": "Mag de eigenaar mij een kortstondig leaseovereenkomst voorstellen?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "a1fe7d34b159::reworded", "question": "Wat is de hoogte van mijn IOAW-uitkering?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "a8280745414a::reworded", "question": "Welke regels gelden er voor mensen zonder vaste woonplek of dakloosheid die een uitkering ontvangen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "bbb8963f868e::reworded", "question": "Is het mogelijk om aanspraak te maken op huurtoeslag?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "517914c305a2::reworded", "question": "Dekken mijn polis de kosten voor middelen tegen een overgevoeligheid?", "term_overlap": 0.4, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "b3f8bc30bfc7::reworded", "question": "Waar kan ik gegevens vinden over een graviditeit in Nederlandse Gebarentaal (NGT)?", "term_overlap": 0.5, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "6d990f3c93cd::reworded", "question": "Op welke voorwaarden heb ik aanspraak op een Ziektewet-uitkering?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "42a8e0aed721::reworded", "question": "Wanneer heb ik recht op een Ziektewet-uitkering in het buitenland?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "87cf7ca0ecab::reworded", "question": "Wat is de hoogte van mijn Ziektewet-uitkering?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "4eefed913d06::reworded", "question": "Op welke plek kan ik gegevens over de Ziektewet-uitkering in Nederlandse Gebarentaal (NGT) raadplegen?", "term_overlap": 0.5714, "longest_ngram": 7, "flagged": true, "variant": "reworded"}
+{"item_id": "ce9e82ba4880::reworded", "question": "Op welke wijze kan ik als persoon onder de achttien jaar de verantwoordelijkheid over mijn nakomeling verkrijgen?", "term_overlap": 0.2857, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "9b19cbea5b28::reworded", "question": "Welke acties zijn mogelijk wanneer een persoon een juridisch proces start om mij de mond te houden te dwingen (SLAPP)?", "term_overlap": 0.4, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "4da3ecd6f9d5::reworded", "question": "Op welk moment moet ik mijn jongeling registreren bij de primaire onderwijsinstelling?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "be111b006fb6::reworded", "question": "Op welk moment kan mijn jongeling naar de onderwijsinstelling?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "1116a767290d::reworded", "question": "Is er een financiële tegemoetkoming beschikbaar voor het plaatsen van zonnepanelen?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "c9ef410ea442::reworded", "question": "Hoeveel moet ik betalen voor een reisdocument of legitimatiebewijs als ik in het buitenland verblijf?", "term_overlap": 0.3333, "longest_ngram": 5, "flagged": true, "variant": "reworded"}
+{"item_id": "9c930d895e63::reworded", "question": "Wat is de looptijd van een reisdocument of Nederlandse ID-kaart?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "75ed0002797a::reworded", "question": "Wat is de prijs van een reisdocument of legitimatiebewijs?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "c9f13d35cd64::reworded", "question": "Wat zijn de kosten voor het innen van een schuld?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "6fae3a4179a5::reworded", "question": "Op welke manier kan ik het bedrag van mijn WW-uitkering bepalen?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "ef4adb237800::reworded", "question": "Wat is de hoogte van mijn Wajong-uitkering?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "reworded"}
+{"item_id": "c91b2c335b89::reworded", "question": "Wat is de hoogte van mijn AOW?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "fc525894a6c8::reworded", "question": "Wat is de hoogte van de Anw-uitkering?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "reworded"}
+{"item_id": "d51bc0bbd7db::reworded", "question": "Welk bedrag moeten vve’s opzij zetten voor uitgebreide reparaties?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "ae6620bdff70::reworded", "question": "Welke stappen kan ik ondernemen bij een vermoeden van mishandeling van minderjarigen?", "term_overlap": 0.4, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "35a174cd197c::reworded", "question": "Op welke wijze kan ik mijn standpunt uiten over de overheid?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "0353d3631b17::reworded", "question": "Is het mogelijk om maaltijden en vloeistoffen mee te nemen in een persoonlijke houder of container?", "term_overlap": 0.375, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "0129902ae1c6::reworded", "question": "Op welke wijze kan ik een Verklaring Omtrent het Gedrag (VOG) aanvragen?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "4cab575864db::reworded", "question": "Op welke wijze kan ik een persoon verzoeken om voor mij te kiezen?", "term_overlap": 0.25, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "6779d1e83d0b::reworded", "question": "Hoeveel moet men betalen voor een zorgverzekering te verkrijgen?", "term_overlap": 0.6, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "b8205758b6ad::reworded", "question": "Moet ik een deel zelf betalen voor hulp uit de Wmo?", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "c7478fc91391::reworded", "question": "Wat is het bedrag dat ik zelf moet betalen voor ondersteuning vanuit de Wet langdurige zorg (Wlz)?", "term_overlap": 0.5556, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "8310d59b1e0d::reworded", "question": "Waar kan ik een bezwaar leggen tegen een publieke organisatie?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "eb3b0c4ff251::reworded", "question": "Wordt transport naar het ziekenhuis gedekt door de standaard dekking van de polis?", "term_overlap": 0.1667, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "cf46ecca7ee6::reworded", "question": "Welke geneesmiddelen worden gedekt?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "d30e3b7380d8::reworded", "question": "Op welke locatie kan ik mijn keuze uiten op de datum van de verkiezingen in het jaar 2027?", "term_overlap": 0.2857, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "d329a1eea330::reworded", "question": "Voor wie stem ik tijdens de verkiezingen voor het waterschap?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "cadf67737357::reworded", "question": "Is een certificaat vereist voor het besturen van een luchtballon, een zweefvliegtuig, een parachutevliegtuig of een delta?", "term_overlap": 0.1429, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "a9978df1e46b::reworded", "question": "Wat is de maximale tijdsduur van mijn avond- en nachtwerk?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "e37900218de5::reworded", "question": "Wat is de impact van de energieclassificatie op de huurprijzen van mijn verblijfplaats?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "f31d3379d1ea::reworded", "question": "Welke diverse vormen van leaseovereenkomsten bestaan er voor een verblijfplaats?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "b55895e3279d::reworded", "question": "Is het toegestaan om met een pabodiploma werken als docent in het voortgezet onderwijs?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "f670fb823a36::reworded", "question": "Welk bedrag aan ondersteuning voor de levensonderhoud van de levensgezel ontvang ik of moet ik voldoen?", "term_overlap": 0.1667, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "7ada4596e3d1::reworded", "question": "Wat is de omvang van de strafgelden in Nederland?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "983d2d47dbbe::reworded", "question": "Aan welke voorwaarden moeten ondernemingen zich houden bij het bewaren van pyrotechnische artikelen?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "63738fa0b96e::reworded", "question": "Moet mijn minderjarige een persoonlijke reisdocument of legitimatiebewijs hebben?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "9d59e4f7d269::reworded", "question": "Mijn contract wordt beëindigd. Hoe lang is de periode die mijn organisatie moet afwachten?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "7968aabf6c04::reworded", "question": "Ik wil iemand werkloos maken. Wat is mijn periode van kennisgeving?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "dd456bbe9c9c::reworded", "question": "Bij wie kan ik bezwaren over de herrie van de toestellen indienen?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "d2bda3240820::reworded", "question": "Hoeveel moet men betalen voor de studie aan de hogeschool of de universiteit?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "cc46331298ff::reworded", "question": "Welk Cx-label heeft mijn onbemand luchtvaartuig?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "b623d61011ef::reworded", "question": "Is het mogelijk om als nieuwe ondernemer financiering te verkrijgen of te ontvangen?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "04b7c9594464::reworded", "question": "Ik bereik de volwassenheid: geef een lijst van zaken die je moet weten en afhandelen.", "term_overlap": 0.1429, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "591eaf624f28::reworded", "question": "Welke sancties volgen voor het hebben of laten losgaan van niet toegestane pyrotechnische artikelen?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "e8d1af17a0c6::reworded", "question": "Ik heb ondersteuning vereist: stel een lijst samen van wat u moet begrijpen en afhandelen.", "term_overlap": 0.1429, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "08031877accb::reworded", "question": "Waar kan ik aangeven dat gegevens over reizen niet voor alle personen bereikbaar zijn?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "90f7c3ad449d::reworded", "question": "Beëindigen van mijn studie: maak een overzicht van wat je moet weten en regelen", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "0c5d60ae10d9::reworded", "question": "Ontvang ik een betaling voor het opvangen van een pleegkind?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "2e05f554f960::reworded", "question": "Op welke manier kan ik een parkeervergunning voor personen met een beperking aanvragen?", "term_overlap": 0.4, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "89ee69a61872::reworded", "question": "Ontvang ik een vergoeding als ik ziek ben geworden door het werken met schadelijke materialen?", "term_overlap": 0.1429, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "ccf6cdddf74c::reworded", "question": "Mag ik als onbetaalde helper personen transporteren?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "55b947e7731e::reworded", "question": "Bij welke instantie kan ik een VISpas aanvragen?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "50b06a6d41aa::reworded", "question": "Is het toegestaan om berichten te versturen, telefonisch contact te hebben en naar geluiden te genieten tijdens het besturen van een voertuig?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "9fad68f8169d::reworded", "question": "Een niet-Nederlandse samenwerkingsverband naar Nederland brengen: stel een lijst samen van wat u moet begrijpen en voorbereiden.", "term_overlap": 0.1111, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "3f65d5abef25::reworded", "question": "Naar Nederland verhuizen voor een baan: stel een lijst samen van wat u moet begrijpen en voorbereiden.", "term_overlap": 0.25, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "a5f378b3755d::reworded", "question": "Op welk moment draag ik een persoonlijke bijdrage voor mijn medische behandeling?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "d241a214e37b::reworded", "question": "Welke familienaam kan ik voor mijn nakomeling selecteren?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "18ae3253ad5e::reworded", "question": "Waar kan ik terecht met een bezwaar over ondersteuning voor minderjarigen?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "7f580ae72adb::reworded", "question": "Waar moet ik rekening mee houden bij het kiezen van de eerste naam voor mijn nakomeling?", "term_overlap": 0.7143, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "b5c49269cc86::reworded", "question": "Is het toegestaan om mijn nakomeling twee familienamen toe te kennen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "c783879cf5f4::reworded", "question": "Hoe registreer ik een baby die in het buitenland is gekomen?", "term_overlap": 0.25, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "7e48074d66f2::reworded", "question": "Op welke manier kan ik een typefout in het geboortebewijs laten corrigeren?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "d77968f8fc8e::reworded", "question": "Op welke manier meld ik een nieuwe baby aan?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "138bb60663d3::reworded", "question": "Waar melden de komst van een baby in een voertuig zich?", "term_overlap": 0.2, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "2656386779cc::reworded", "question": "Mijn levensgenoot behoeft ondersteuning: stel een lijst samen van relevante informatie en zaken die af te handelen zijn.", "term_overlap": 0.2727, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "67560945e0c0::reworded", "question": "Mijn parent behoeft ondersteuning: genereer een lijst van relevante informatie en zaken om te organiseren.", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "891c64ed2c0a::reworded", "question": "Is het mogelijk om mijn fysieke welzijn te controleren met een eigen onderzoek?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "8b340b6c3655::reworded", "question": "Waar kan ik gegevens over de stemmingen in Nederlandse Gebarentaal opvragen?", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "260f25ca258a::reworded", "question": "Op welk moment start mijn AOW?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "194e357b2ffa::reworded", "question": "Welke informatie wordt beschreven in het Financieel Jaarverslag van het Rijk (FJR)?", "term_overlap": 0.6667, "longest_ngram": 7, "flagged": true, "variant": "reworded"}
+{"item_id": "648157c2928b::reworded", "question": "Zijn medische apparaten inbegrepen in de standaardvoorziening?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "259403de7f8a::reworded", "question": "Worden mijn tandartskosten gedekt?", "term_overlap": 0.0, "longest_ngram": 0, "flagged": false, "variant": "reworded"}
+{"item_id": "8ab3b93ff6a0::reworded", "question": "Worden fysieke behandeling en bewegingstraining gedekt door het standaardaanbod?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "9ace8a8329f5::reworded", "question": "Moet men een medische polis hebben?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "8ca584cfd97e::reworded", "question": "Kan ik (nog) een WAO-uitkering ontvangen?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "87ab6ba03f95::reworded", "question": "Veelgestelde vragen over de combinatie van rollen", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "f0e3d012b9d5::reworded", "question": "Op welke manier kan ik in Nederland doceren met een diploma uit het buitenland?", "term_overlap": 0.4, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "d98fef8f9345::reworded", "question": "Hoe word ik directeur in het middelbare onderwijs?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "d6d667589a28::reworded", "question": "Welke taken vervult de leerlingenraad binnen de school?", "term_overlap": 0.8, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "2853e6346bbc::reworded", "question": "Is het mogelijk om ondersteuning door de Wet langdurige zorg (Wlz) ook in mijn eigen woning te ontvangen?", "term_overlap": 0.7778, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "609714a6da69::reworded", "question": "Is het mogelijk om een bezwaar aan te tekenen tegen de Raad voor de Kinderbescherming?", "term_overlap": 0.4, "longest_ngram": 5, "flagged": true, "variant": "reworded"}
+{"item_id": "85b531bb07b8::reworded", "question": "Is het voor mij als buitenlander verplicht om mijn adreswijziging te melden bij de Immigratie- en Naturalisatiedienst?", "term_overlap": 0.6667, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "ecb2dcbad5aa::reworded", "question": "Is het mogelijk om mijn internationale vonnis in Nederland te volbrengen?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "3cb899a3e99f::reworded", "question": "Op welke wijze functioneert (super)snelrecht?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "62ee403e539c::reworded", "question": "Mag ik als leverancier van zaad of een eicel protesteren tegen het delen van mijn informatie?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "c8ff82f27ab0::reworded", "question": "Op welke wijze bepalen primaire scholen de tijden en de duur van de lessen?", "term_overlap": 0.5714, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "68281d0233fb::reworded", "question": "Op welke wijze kan ik als Surinamer de Nederlandse staatsburgerschap opnieuw verkrijgen?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "00d295f57f86::reworded", "question": "Beschikken personen met een beperking over aanvullende ondersteuning bij het onderwijs?", "term_overlap": 0.5, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "03085c03ba3b::reworded", "question": "Is het mogelijk om gegevens te verkrijgen uit het Nationaal Register Overledenen (NRO)?", "term_overlap": 0.7143, "longest_ngram": 5, "flagged": true, "variant": "reworded"}
+{"item_id": "9e686be76933::reworded", "question": "Is het toegestaan dat asielzoekers vrijwilligerswerk verrichten?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "f89dea245c44::reworded", "question": "Welke papieren kan ik aanvragen bij de vertegenwoordigingen van Nederland in andere landen?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "d95ccad41a3a::reworded", "question": "Ontvang ik een betaling wanneer ik gedurende mijn bestaan een orgaan schenk?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "730a449248f2::reworded", "question": "Op welke manier kan ik mijn gestorven gestalte overdragen aan de medische wereld?", "term_overlap": 0.1667, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "bdb72d8fab5c::reworded", "question": "Welke informatie is nodig wanneer ik pyrotechnische artikelen wil aanbieden?", "term_overlap": 0.4, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "ac0ea6f4ffc3::reworded", "question": "Is het mogelijk dat ik mijn baan verlies wanneer ik niet in staat ben om te werken vanwege gezondheidsproblemen?", "term_overlap": 0.1429, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "b89c70716d9d::reworded", "question": "Ik heb een baan en ben een tijdlang niet gezond: geef een samenvatting van wat u moet begrijpen en organiseren.", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "f0cd04817ffa::reworded", "question": "Wat is de laagste toegestane snelheid op de openbare weg?", "term_overlap": 0.4, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "637dff4b2936::reworded", "question": "Wat zijn personen die het verkeer regelen en degenen die toezien op de verkeersveiligheid?", "term_overlap": 0.5, "longest_ngram": 5, "flagged": true, "variant": "reworded"}
+{"item_id": "dff397eb4aed::reworded", "question": "Op welke plaatsen mag ik met een gehandicaptenparkeerkaart mijn voertuig plaatsen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "788f6388417e::reworded", "question": "Is het verplicht dat mijn kleine in het voertuig in een veiligheidsstoeltje zit?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "376bbe32f4af::reworded", "question": "Op welke manier kan ik mijn adreswijziging melden bij de lokale overheid?", "term_overlap": 0.2, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "bcd504c84ec4::reworded", "question": "Wanneer word ik beschouwd als een naaste die zorg verleent?", "term_overlap": 0.4, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "576541b42806::reworded", "question": "Wat is een traject van studie?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "d92a7c89ee45::reworded", "question": "Welk aantal kinderen mag er in een klaslokaal aanwezig zijn?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "561a02806613::reworded", "question": "Wie controleert de verplichting om naar school te gaan?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "reworded"}
+{"item_id": "0245d921fdcc::reworded", "question": "Wat moet ik als dienstverlener treffen om aan de Wet kwaliteit, klachten en geschillen zorg (Wkkgz) te beantwoorden?", "term_overlap": 0.6667, "longest_ngram": 7, "flagged": true, "variant": "reworded"}
+{"item_id": "57cf875af9fc::reworded", "question": "Op welk moment krijg ik mijn bewijs van deelname of voltooiing?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "4ac571e2070b::reworded", "question": "Wat is vereist wanneer ik mijn geneesmiddelen meeneem tijdens een tocht?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "8edcaa4b403d::reworded", "question": "Waar kan ik controleren of een gestorven familielid een testament had?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "ec06eb568d0f::reworded", "question": "Op welke manier kan ik een bezwaar maken over de levering van de post?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "fc7f8668299c::reworded", "question": "Welke stappen moet ik ondernemen bij een bezwaar tegen een vliegmaatschappij?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "bd9eb26ec0e7::reworded", "question": "Ontvang ik ondersteuning bij het reizen per vliegtuig met een verminderde bewegingsvrijheid?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "aca5fe2e6527::reworded", "question": "Is er een financiële bijdrage beschikbaar voor een systeem voor verwarming?", "term_overlap": 0.2, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "f530d48c0a6c::reworded", "question": "Wordt er belasting toegevoegd aan mijn kosten voor elektriciteit en gas?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "02bbbc50dd00::reworded", "question": "Heb ik als benadeelde partij recht op juridische hulp?", "term_overlap": 0.2, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "7c6f9d3f9f1c::reworded", "question": "Op welke manier kan ik een bezwaar maken tegen mijn juridisch adviseur?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "9aaf10d6d0bd::reworded", "question": "Sterven: stel een lijst samen van wat u moet begrijpen en organiseren", "term_overlap": 0.0, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "14306cf48859::reworded", "question": "Wat zijn mijn bevoegdheden en verplichtingen wanneer ik wordt vastgezet voor een delict?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "b5408e8bf5a6::reworded", "question": "Hoe verbeter ik de bescherming van mijn onderneming?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "a00e40002f40::reworded", "question": "Waar kan ik als sekswerkster gevaarlijke situaties op de werkplek melden?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "d03f1fbf0229::reworded", "question": "Wat is het onderscheid tussen een reisdocument en een legitimatiebewijs?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "63e8da16e359::reworded", "question": "Op welke plek kan ik een reisdocument of identiteitsbewijs verkrijgen wanneer ik in het buitenland verblijf?", "term_overlap": 0.3333, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "3b3ace798aa9::reworded", "question": "Welke stappen kan ik ondernemen wanneer ik het doelwit ben van het openbaar maken van mijn privégegevens?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "75d637f4c6da::reworded", "question": "Hoe kan ik controleren of de concentratie van edelmetalen in een product juist is?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "42efcd13f0d8::reworded", "question": "Op welke plek kan ik mijn voertuig met een accu laten vullen?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "c528136c56fb::reworded", "question": "Wie is toegestaan om een archeologisch vooronderzoek of een opgraving uit te voeren?", "term_overlap": 0.6, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "2fffd078d570::reworded", "question": "Waar kan ik een rapport indienen over beelden van kinderporno op het web?", "term_overlap": 0.2, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "7d4ed3c5ebc5::reworded", "question": "Is het mogelijk om een financiële bijdrage te ontvangen voor de verduurzaming van mijn woning?", "term_overlap": 0.5, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "44f99543feb7::reworded", "question": "Wat vindt plaats bij een NAVO-top?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "14f139bf8f5c::reworded", "question": "Wat moet ik doen als ik mijn baan verlies?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "24cf56c32117::reworded", "question": "Op welke wijze kan ik mijn dienstverband beëindigen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "ebc6e6c6d096::reworded", "question": "Mag ik de overeenkomst met mijn personeel onmiddellijk beëindigen?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "9a7d0fd195b8::reworded", "question": "Op welk moment kan ik direct worden beëindigd?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "reworded"}
+{"item_id": "a9de66dda918::reworded", "question": "Welke stappen moet ik ondernemen wanneer ik een personeelslid wil beëindigen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "42bb7a1b3702::reworded", "question": "Is het mogelijk voor werkgevers om een financiële bijdrage te ontvangen wanneer zij een leerplaats beschikbaar stellen?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "44eb305e4253::reworded", "question": "Welke instellingen die zorg leveren zijn verplicht om een jaarverslag op te stellen?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "3be7b24c2360::reworded", "question": "Wat is de betekenis van de Dienstenrichtlijn voor publieke instanties?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "e3231038b660::reworded", "question": "Wat kan ik doen als de financiële instelling mijn verzoek voor een professionele rekening voor mijn onderneming weigert?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "6526c227846f::reworded", "question": "Welke gegevens geeft de opvangplek door wanneer mijn kleine naar de lagere school gaat?", "term_overlap": 0.4286, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "960716e3292a::reworded", "question": "Op welke manieren kan ik mijn erkende verbintenis stopzetten?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "0460ec164896::reworded", "question": "Op welke momenten is het toegestaan om het Fries te hanteren?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "a502c53f9037::reworded", "question": "Op welke manier kan ik een echtscheiding aanvragen?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "reworded"}
+{"item_id": "673e7596d3a8::reworded", "question": "Op welke manier kan ik een faciliteit voor de zorg van kinderen openen?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "a4d3e85918aa::reworded", "question": "Bestaat er een gespecialiseerde overgangsexamen voor minderjarigen met een handicap?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "0eadbb034a97::reworded", "question": "Op welk moment is een Amerikaans SSN/TIN vereist tijdens het indienen van de belastingaangifte?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "92a33184e844::reworded", "question": "Mijn student loopt het risico om extremistisch te worden. Waar kan ik ondersteuning of gegevens vinden?", "term_overlap": 0.2857, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "a1e584c1684d::reworded", "question": "Wat is mijn salaris als instructeur in het basisonderwijs?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "2dc55769c9fe::reworded", "question": "Welke mogelijkheden heb ik na het voltooien van een associate degree?", "term_overlap": 0.5, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "48302c854f56::reworded", "question": "Worden de informatie van mijn minderjarige beschermd tijdens de elektronische overdracht tussen het lokale bestuur en jeugdbescherming?", "term_overlap": 0.1111, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "5d07492a70f2::reworded", "question": "Wat is de wettelijke regelgeving voor de maximale werkuren en de verplichte pauzes bij transport over de weg?", "term_overlap": 0.375, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "9fd7bd9c9758::reworded", "question": "Welke acties kan ik ondernemen wanneer mijn minderjarige naar een ander land is weggevoerd?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "d70f9c480f08::reworded", "question": "Ik ben getroffen door een misbruik van mijn persoonsgegevens. Welke acties kan ik ondernemen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "70113a9ae17c::reworded", "question": "Op welke manier kan ik het misbruik van mijn persoonlijke gegevens tegengaan?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "b0f28b12ddef::reworded", "question": "Wie betaalt de ondersteuning bij psychische problemen van mijn kind?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "e78c2b3b50eb::reworded", "question": "Op welke manier kan ik het slecht behandelen van bejaarden herkennen?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "3ac57c3e336d::reworded", "question": "Waar kan ik ondersteuning krijgen voor een vlotte overgang van mijn cliënten tussen ziekenhuis, tijdelijk verblijf of thuis?", "term_overlap": 0.2222, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "5ad5cc1d9e73::reworded", "question": "Welke stappen kan ik ondernemen wanneer ik vermoed dat mijn bewindvoerder, curator of mentor onbetrouwbaar is?", "term_overlap": 0.4286, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "2d0b7f5d863c::reworded", "question": "Wat bespreek ik met de zorgverlener over de schoonheidsoperatie?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "e1cff994f91e::reworded", "question": "Is het mogelijk om een esthetische behandeling in het buitenland te ondergaan?", "term_overlap": 0.2, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "57f7aae1d04c::reworded", "question": "Is het toegestaan om een uithangbord aan de route te zetten?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "e28b83c43fe1::reworded", "question": "Wat is een overeenkomst over belastingen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "7dcc19210158::reworded", "question": "Wat is de bron van de middelen voor de huisvesting van vluchtelingen?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "de2063147295::reworded", "question": "Bezoeken de nakomelingen van asielzoekers een onderwijsinstelling?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "6299c82f9cb3::reworded", "question": "Hoe voorkom ik als wielrenner het blinde punt van een zware transportwagen?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "0e00ffbfb31a::reworded", "question": "Op welke wijze is Nederland gereed voor een nucleaire ramp in het buitenland?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "6220a04cd347::reworded", "question": "Leren: stel een lijst samen van wat je moet weten en organiseren", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "b52b0aa9ba5a::reworded", "question": "Wat is de eCall-functie in mijn voertuig?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "c0fc9e5f297d::reworded", "question": "Worden mijn identificatie en locatie zichtbaar wanneer ik via een draagbaar toestel het noodnummer bel?", "term_overlap": 0.125, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "7b648d070595::reworded", "question": "Wat is het onderscheid tussen een woning voor lage inkomens, een woning voor gemiddelde inkomens en een woning op de particuliere markt?", "term_overlap": 0.1429, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "7243dc183a44::reworded", "question": "Wat houdt CE-markering in voor materialen voor de bouw?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "510edcd016cc::reworded", "question": "Wat is de hoogste som voor een lening onder Nationale Hypotheek Garantie (NHG)?", "term_overlap": 0.5714, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "ec637ed2f241::reworded", "question": "Op welke momenten moet ik de lichten van mijn voertuig aan doen?", "term_overlap": 0.75, "longest_ngram": 1, "flagged": true, "variant": "reworded"}
+{"item_id": "df5e9d42c7a2::reworded", "question": "Op welke wijze wordt het resultaat bepaald van de stemmingen voor de Provinciale Staten en de waterschappen?", "term_overlap": 0.5714, "longest_ngram": 5, "flagged": true, "variant": "reworded"}
+{"item_id": "f24774f8ef31::reworded", "question": "Stempas gemis of niet binnengekregen. Wat nu?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "2c6e6c885d9c::reworded", "question": "Mag een internetpagina zonder toestemming gegevens opslaan?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "ddedff2a2843::reworded", "question": "Op welke manier schrijf ik me in voor een studie aan een hogeschool of universiteit?", "term_overlap": 0.6, "longest_ngram": 5, "flagged": true, "variant": "reworded"}
+{"item_id": "2d326c3b94c8::reworded", "question": "Uw jongere bezoekt de basisschool: stel een lijst samen van informatie die u nodig heeft en zaken die u moet afhandelen.", "term_overlap": 0.3, "longest_ngram": 4, "flagged": true, "variant": "reworded"}
+{"item_id": "ecf3a09f1faa::reworded", "question": "Een pand uitlenen: stel een lijst samen van wat u moet begrijpen en organiseren.", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "4dd9fac2097a::reworded", "question": "Op welke manier schrijf ik me in voor een mbo-opleiding?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "reworded"}
+{"item_id": "b867ebc5a535::reworded", "question": "Welke bedragen voor de woning en de medische polis mag ik aftrekken van het basissalaris van mijn personeel?", "term_overlap": 0.2857, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "bc04f41c4c96::reworded", "question": "Wat moet ik doen als ik financiële verplichtingen overneem?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "44ba77b2b148::reworded", "question": "Waar kan ik geneesmiddelen verkrijgen?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "b4e2f541ea27::reworded", "question": "Op welke middelen moet ik een voorschrift aanvragen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "281c83625798::reworded", "question": "Welke voordelen zijn er wanneer ik medicijnen op voorschrift bij een dokter en een medicijnwinkel haal?", "term_overlap": 0.1667, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "e7d1886de6e9::reworded", "question": "Mag een behandelaar een middel geven dat niet voor mijn kwaal bedoeld is?", "term_overlap": 0.2, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "de6489afa94e::reworded", "question": "Op welke manier kan ik als eigenaar van een pand een energiecertificaat voor mijn verblijfplaats verkrijgen?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "befab1f9e295::reworded", "question": "Welke actie is vereist wanneer een nummerbord ontbreekt of is weggenomen?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "b08c764f0bb9::reworded", "question": "Mag mijn organisatie een akkoord krijgen om pyrotechniek te laten ontploffen?", "term_overlap": 0.1667, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "451472af7696::reworded", "question": "Naar een zorginstelling gaan: stel een lijst samen van wat u moet begrijpen en organiseren.", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "e9337a2fdc40::reworded", "question": "Wat is een collectieve arbeidsovereenkomst?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "reworded"}
+{"item_id": "03222ed47a83::reworded", "question": "Wat moet ik verzorgen als ik in Nederland ga verblijven?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "22d34e213e4f::reworded", "question": "Is het toegestaan om folie of een coating aan te brengen op de glasoppervlakken van mijn voertuig?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "e07e958695bb::reworded", "question": "Ontvang ik een betaling bij de wederverkoop van mijn creatie?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "8489019c8278::reworded", "question": "Is het toegestaan om teksten, composities of afbeeldingen van derden toe te passen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "10c310b169a7::reworded", "question": "Op welke wijze kan ik een bescherming voor een uitvinding aanvragen?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "reworded"}
+{"item_id": "dad54b5c1a2d::reworded", "question": "Wat zijn de gevolgen wanneer ik een straf krijg voor een overtreding in het verkeer of het te hard rijden?", "term_overlap": 0.1667, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "368641ee7303::reworded", "question": "Huwelijk: stel een lijst samen van wat u moet weten en voorbereiden.", "term_overlap": 0.1667, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "b6ab17210d7f::reworded", "question": "Gezamenlijk wonen: stel een lijst op van wat u moet weten en organiseren", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "8b6446d9eb61::reworded", "question": "Een samenlevingscontract tekenen: stel een lijst op van zaken die u moet weten en regelen.", "term_overlap": 0.1429, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "8625325aa8f2::reworded", "question": "Is het mogelijk dat ik een strafmaat overkom als ik zonder chauffeurskaart of vergunning taxidiensten aanbied?", "term_overlap": 0.4286, "longest_ngram": 1, "flagged": false, "variant": "reworded"}
+{"item_id": "7bb0c39a3d60::reworded", "question": "Is het mogelijk om financiële steun te ontvangen voor het weghalen van asbest?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "a886cf3dbb3b::reworded", "question": "Welke actie moet ik ondernemen wanneer ik een geelpoothoornaar aanschouw?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "reworded"}
+{"item_id": "06727102e577::real_user", "question": "Mag ik een bedrijf beginnen terwijl ik een WW-uitkering krijg?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "e237fc7e5017::real_user", "question": "Hoeveel geld krijg ik per maand van mijn uitkering?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "b99ecbf53706::real_user", "question": "Kan ik een beurs krijgen om leraar te worden?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "1c2f53826114::real_user", "question": "Mag mijn huisbaas me een contract geven waar ik maar een tijdje mag blijven wonen?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "a1fe7d34b159::real_user", "question": "Hoeveel geld krijg ik per maand van de IOAW?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "a8280745414a::real_user", "question": "Wat zijn de regels voor mensen die op straat slapen of geen huis hebben en een uitkering krijgen?", "term_overlap": 0.1429, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "bbb8963f868e::real_user", "question": "Heb ik recht op extra geld voor mijn huur?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "517914c305a2::real_user", "question": "Betaalt mijn verzekering de pillen tegen mijn allergie?", "term_overlap": 0.75, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "b3f8bc30bfc7::real_user", "question": "Hoe kan ik in gebarentaal (NGT) zien hoe het zit met zwanger zijn?", "term_overlap": 0.8, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "6d990f3c93cd::real_user", "question": "Wanneer krijg ik geld van de Ziektewet?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "42a8e0aed721::real_user", "question": "Wanneer krijg ik een uitkering als ik ziek ben in het buitenland?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "87cf7ca0ecab::real_user", "question": "Hoeveel geld krijg ik per maand als ik ziek ben?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "4eefed913d06::real_user", "question": "Hoe kan ik de Ziektewet-uitkering in gebarentaal bekijken?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "ce9e82ba4880::real_user", "question": "Hoe kan ik de baas worden over mijn kind als ik zelf nog jong ben?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "9b19cbea5b28::real_user", "question": "Wat moet ik doen als iemand me probeert te dwarsbomen met een rechtszaak om me de mond te snoeren?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "4da3ecd6f9d5::real_user", "question": "Wanneer moet ik mijn kleine inschrijven voor de school?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "be111b006fb6::real_user", "question": "Wanneer mag mijn kleine naar school?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "1116a767290d::real_user", "question": "Kun ik wat geld krijgen voor die platen op mijn dak?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "c9ef410ea442::real_user", "question": "Hoeveel kost een paspoort of ID-kaart als ik niet in Nederland woon?", "term_overlap": 0.8333, "longest_ngram": 4, "flagged": true, "variant": "real_user"}
+{"item_id": "9c930d895e63::real_user", "question": "Hoe lang mag ik mijn ID of paspoort gebruiken?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "75ed0002797a::real_user", "question": "Hoeveel moet ik betalen voor een paspoort of ID-kaart?", "term_overlap": 0.5, "longest_ngram": 4, "flagged": true, "variant": "real_user"}
+{"item_id": "c9f13d35cd64::real_user", "question": "Wat moet ik betalen voor die extra kosten?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "6fae3a4179a5::real_user", "question": "Hoeveel geld krijg ik precies per maand van de WW?", "term_overlap": 0.4, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "ef4adb237800::real_user", "question": "Hoeveel geld krijg ik per maand van de Wajong?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "c91b2c335b89::real_user", "question": "Hoeveel AOW krijg ik?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "fc525894a6c8::real_user", "question": "Hoeveel geld krijg je per maand van de Anw?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "d51bc0bbd7db::real_user", "question": "Hoeveel moet een VvE opzij zetten voor de grote klussen?", "term_overlap": 0.1667, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "ae6620bdff70::real_user", "question": "Wat moet ik doen als ik denk dat een kind mishandeld wordt?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "35a174cd197c::real_user", "question": "Hoe kan ik laten weten wat ik vind van hoe het land wordt bestuurd?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "0353d3631b17::real_user", "question": "Mag ik mijn eigen bakje en beker meenemen om iets te halen?", "term_overlap": 0.8, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "0129902ae1c6::real_user", "question": "Hoe vraag ik een VOG aan?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "4cab575864db::real_user", "question": "Hoe kan ik iemand vragen om voor mij te stemmen?", "term_overlap": 1.0, "longest_ngram": 5, "flagged": true, "variant": "real_user"}
+{"item_id": "6779d1e83d0b::real_user", "question": "Hoeveel moet ik betalen voor een zorgverzekering?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "b8205758b6ad::real_user", "question": "Moet ik zelf ook wat betalen voor de hulp van de Wmo?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "c7478fc91391::real_user", "question": "Wat moet ik zelf betalen voor de Wlz?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "8310d59b1e0d::real_user", "question": "Waar kan ik een klacht maken over de overheid?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "eb3b0c4ff251::real_user", "question": "Wordt het vervoer naar het ziekenhuis vergoed door mijn verzekering?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "cf46ecca7ee6::real_user", "question": "Welke pillen betaal ik niet zelf?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "d30e3b7380d8::real_user", "question": "Waar kan ik gaan stemmen op die dag in maart?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "d329a1eea330::real_user", "question": "Waar moet ik op stemmen bij die verkiezingen voor het water?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "cadf67737357::real_user", "question": "Moet ik een papiertje hebben om te mogen gaan ballonvaren, zweefvliegen, schermvliegen en deltavliegen?", "term_overlap": 0.7143, "longest_ngram": 5, "flagged": true, "variant": "real_user"}
+{"item_id": "a9978df1e46b::real_user", "question": "Hoe lang mag ik maximaal werken in de nacht?", "term_overlap": 0.75, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "e37900218de5::real_user", "question": "Wat doet het energielabel met de huur van mijn huis?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "f31d3379d1ea::real_user", "question": "Wat voor verschillende soorten huurcontracten zijn er eigenlijk?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "b55895e3279d::real_user", "question": "Kan ik met een pabodiploma werken op een middelbare school?", "term_overlap": 0.25, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "f670fb823a36::real_user", "question": "Hoeveel geld krijg ik van mijn ex of moet ik aan hem/haar betalen?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "7ada4596e3d1::real_user", "question": "Wat moet je betalen als je een boete krijgt in Nederland?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "983d2d47dbbe::real_user", "question": "Wat moet een bedrijf doen als ze vuurwerk willen bewaren?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "63738fa0b96e::real_user", "question": "Moet mijn kleine een eigen ID of paspoort hebben?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "9d59e4f7d269::real_user", "question": "Hoe lang moet ik nog blijven werken als ik mijn baan verlies?", "term_overlap": 0.2, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "7968aabf6c04::real_user", "question": "Hoe lang moet ik van tevoren zeggen dat iemand moet stoppen?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "dd456bbe9c9c::real_user", "question": "Wie kan ik bellen of waar kan ik terecht als het te hard is van die vliegtuigen?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "d2bda3240820::real_user", "question": "Hoeveel moet ik betalen voor de studie?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "cc46331298ff::real_user", "question": "Wat voor label heeft mijn vliegapparaat?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "b623d61011ef::real_user", "question": "Kan ik geld krijgen of lenen om mijn eigen bedrijf te beginnen?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "04b7c9594464::real_user", "question": "Wat moet ik doen als ik 18 word?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "591eaf624f28::real_user", "question": "Wat krijg ik als ik met illegaal vuurwerk word gepakt?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "e8d1af17a0c6::real_user", "question": "Wat moet ik doen als ik hulp wil?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "08031877accb::real_user", "question": "Waar kan ik laten weten dat de reisinfo niet voor iedereen te zien is?", "term_overlap": 0.2, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "90f7c3ad449d::real_user", "question": "Wat moet ik doen als ik wil stoppen met studeren?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "0c5d60ae10d9::real_user", "question": "Krijg ik geld voor het opvangen van een pleegkind?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "2e05f554f960::real_user", "question": "Hoe krijg ik een parkeerticket voor mensen met een beperking?", "term_overlap": 0.6667, "longest_ngram": 4, "flagged": true, "variant": "real_user"}
+{"item_id": "89ee69a61872::real_user", "question": "Krijg ik een vergoeding als ik ziek ben geworden door het werken met giftige stoffen?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "ccf6cdddf74c::real_user", "question": "Mag ik mensen rijden als ik het gratis doe?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "55b947e7731e::real_user", "question": "Waar kan ik een VISpas krijgen?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "50b06a6d41aa::real_user", "question": "Mag ik appen, bellen en muziek luisteren als ik rijd?", "term_overlap": 0.6, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "9fad68f8169d::real_user", "question": "Hoe kan ik mijn vriend uit het buitenland naar Nederland laten komen? Wat moet ik doen?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "3f65d5abef25::real_user", "question": "Wat moet ik doen als ik naar Nederland wil gaan om te werken?", "term_overlap": 0.5, "longest_ngram": 5, "flagged": true, "variant": "real_user"}
+{"item_id": "a5f378b3755d::real_user", "question": "Wanneer moet ik het eigen risico betalen?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "d241a214e37b::real_user", "question": "Wat voor achternaam mag ik geven aan mijn baby?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "18ae3253ad5e::real_user", "question": "Waar kan ik terecht als ik ergens niet blij over ben met de hulp voor mijn kind?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "7f580ae72adb::real_user", "question": "Waar moet ik op letten bij het kiezen van een naam voor mijn baby?", "term_overlap": 0.5, "longest_ngram": 4, "flagged": true, "variant": "real_user"}
+{"item_id": "b5c49269cc86::real_user", "question": "Kan mijn kind twee achternamen krijgen?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "c783879cf5f4::real_user", "question": "Hoe meld ik een baby die in het buitenland is geboren aan?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "7e48074d66f2::real_user", "question": "Hoe kan ik een fout in mijn geboortebewijs laten aanpassen?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "d77968f8fc8e::real_user", "question": "Hoe laat ik weten dat er een baby is geboren?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "138bb60663d3::real_user", "question": "Waar moet ik het melden als mijn baby in de auto is geboren?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "2656386779cc::real_user", "question": "Wat moet ik doen voor mijn man/vrouw die hulp nodig heeft?", "term_overlap": 0.6, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "67560945e0c0::real_user", "question": "Wat moet ik doen voor mijn vader/moeder?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "891c64ed2c0a::real_user", "question": "Kan ik zelf checken of ik ziek ben?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "8b340b6c3655::real_user", "question": "Hoe kan ik de verkiezingen zien in gebarentaal?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "260f25ca258a::real_user", "question": "Wanneer krijg ik mijn AOW?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "194e357b2ffa::real_user", "question": "Wat staat er precies in het jaarverslag van de overheid?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "648157c2928b::real_user", "question": "Zitten medische hulpmiddelen in het basispakket?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "259403de7f8a::real_user", "question": "Kunnen mijn tandartskosten terugbetaald worden?", "term_overlap": 0.0, "longest_ngram": 0, "flagged": false, "variant": "real_user"}
+{"item_id": "8ab3b93ff6a0::real_user", "question": "Worden de kosten voor fysio en oefeningen vergoed door de verzekering?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "9ace8a8329f5::real_user", "question": "Moet ik echt een zorgverzekering hebben?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "8ca584cfd97e::real_user", "question": "Krijg ik nog een WAO-uitkering?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "87ab6ba03f95::real_user", "question": "Wat zijn de veelgestelde vragen over de functiemix?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "f0e3d012b9d5::real_user", "question": "Hoe kan ik in Nederland werken als leraar met een diploma uit het buitenland?", "term_overlap": 0.8, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "d98fef8f9345::real_user", "question": "Hoe kan ik directeur worden van een middelbare school?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "d6d667589a28::real_user", "question": "Wat doet die leerlingenraad eigenlijk op school?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "2853e6346bbc::real_user", "question": "Mag ik de Wlz ook gewoon thuis gebruiken?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "609714a6da69::real_user", "question": "Hoe kan ik een klacht maken over de Raad voor de Kinderbescherming?", "term_overlap": 0.75, "longest_ngram": 5, "flagged": true, "variant": "real_user"}
+{"item_id": "85b531bb07b8::real_user", "question": "Moet ik het melden bij de IND als ik ga verhuizen?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "ecb2dcbad5aa::real_user", "question": "Mag ik mijn straf uit een ander land hier in Nederland doen?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "3cb899a3e99f::real_user", "question": "Hoe werkt dat supersnelrecht?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "62ee403e539c::real_user", "question": "Mag ik tegenhouden dat ze mijn info delen als ik een donor ben?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "c8ff82f27ab0::real_user", "question": "Hoe werkt het met de tijden dat kinderen op school zitten?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "68281d0233fb::real_user", "question": "Hoe kan ik als Surinamer weer een Nederlands paspoort krijgen?", "term_overlap": 0.6, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "00d295f57f86::real_user", "question": "Krijgen kinderen met een beperking wat extra hulp bij school?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "03085c03ba3b::real_user", "question": "Kan ik iets zien in het register van overleden mensen?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "9e686be76933::real_user", "question": "Kunnen mensen die hier vluchten ook een beetje helpen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "f89dea245c44::real_user", "question": "Welke papieren kan ik krijgen bij een ambassade of consulat in het buitenland?", "term_overlap": 0.8, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "d95ccad41a3a::real_user", "question": "Krijg ik geld als ik een orgaan geef?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "730a449248f2::real_user", "question": "Hoe kan ik mijn lichaam na mijn dood laten gebruiken voor onderzoek?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "bdb72d8fab5c::real_user", "question": "Hoe kan ik vuurwerk gaan verkopen?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "ac0ea6f4ffc3::real_user", "question": "Mag ik mijn baan verliezen als ik niet kan werken door ziekte?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "b89c70716d9d::real_user", "question": "Ik heb een baan maar ik ben al een tijdje niet meer thuis door mijn gezondheid, wat moet ik nu doen?", "term_overlap": 0.0, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "f0cd04817ffa::real_user", "question": "Hoe hard moet ik minimaal rijden op de weg?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "637dff4b2936::real_user", "question": "Wat zijn die mensen die het verkeer regelen eigenlijk?", "term_overlap": 0.75, "longest_ngram": 5, "flagged": true, "variant": "real_user"}
+{"item_id": "dff397eb4aed::real_user", "question": "Waar mag ik met mijn kaart voor mensen met een beperking staan?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "788f6388417e::real_user", "question": "Moet mijn kleine in de auto in een stoeltje?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "376bbe32f4af::real_user", "question": "Hoe laat ik weten dat ik ben verhuisd?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "bcd504c84ec4::real_user", "question": "Wanneer word ik gezien als iemand die voor een ander zorgt?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "576541b42806::real_user", "question": "Wat is een leerbaan precies?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "d92a7c89ee45::real_user", "question": "Hoeveel kinderen mogen er in een klas?", "term_overlap": 0.75, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "561a02806613::real_user", "question": "Wie controleert of kinderen wel naar school gaan?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "0245d921fdcc::real_user", "question": "Wat moet ik doen om aan de regels van de Wkkgz te voldoen?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "57cf875af9fc::real_user", "question": "Wanneer krijg ik mijn papiertje?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "4ac571e2070b::real_user", "question": "Wat moet ik meenemen als ik mijn pillen mee wil nemen op vakantie?", "term_overlap": 0.4, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "8edcaa4b403d::real_user", "question": "Hoe kan ik weten of een familielid dat is gestorven een testament had?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "ec06eb568d0f::real_user", "question": "Hoe kan ik een klacht maken over de post?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "fc7f8668299c::real_user", "question": "Wat doe ik als ik een probleem heb met een vliegmaatschappij?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "bd9eb26ec0e7::real_user", "question": "Kan ik wat extra ondersteuning krijgen als ik met een gehandicapte stoel moet vliegen?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "aca5fe2e6527::real_user", "question": "Kun ik wat geld krijgen voor een warmtepomp?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "f530d48c0a6c::real_user", "question": "Moet ik belasting betalen over mijn stroom en gas?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "02bbbc50dd00::real_user", "question": "Kan ik hulp krijgen van een advocaat?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "7c6f9d3f9f1c::real_user", "question": "Hoe kan ik een klacht maken over mijn advocaat?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "9aaf10d6d0bd::real_user", "question": "Wat moet ik doen als iemand doodgaat?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "14306cf48859::real_user", "question": "Wat moet ik doen en wat mag ik als de politie me meeneemt omdat ik iets verkeerds heb gedaan?", "term_overlap": 0.2, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "b5408e8bf5a6::real_user", "question": "Hoe kan ik mijn zaak beter beschermen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "a00e40002f40::real_user", "question": "Waar kan ik melden dat het niet veilig is op mijn werk als ik seksverkoop?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "d03f1fbf0229::real_user", "question": "Wat is het verschil tussen een paspoort en een ID-kaart?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "63e8da16e359::real_user", "question": "Hoe krijg ik een identiteitsbewijs als ik niet in Nederland ben?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "3b3ace798aa9::real_user", "question": "Iemand heeft mijn privégegevens online gezet, wat kan ik nu doen?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "75d637f4c6da::real_user", "question": "Hoe kan ik checken of de hoeveelheid goud, zilver of platina in een product echt klopt?", "term_overlap": 0.5, "longest_ngram": 5, "flagged": true, "variant": "real_user"}
+{"item_id": "42efcd13f0d8::real_user", "question": "Waar kan ik mijn auto aan de lader hangen?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "c528136c56fb::real_user", "question": "Wie mag er eigenlijk gaan graven of kijken naar oude spullen in de grond?", "term_overlap": 0.1429, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "2fffd078d570::real_user", "question": "Waar kan ik aanmelden als ik dit soort beelden van kinderen zie online?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "7d4ed3c5ebc5::real_user", "question": "Kunnen we wat geld krijgen om de muren en het dak beter dicht te maken?", "term_overlap": 0.5714, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "44f99543feb7::real_user", "question": "Wat doen ze eigenlijk op een NAVO-top?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "14f139bf8f5c::real_user", "question": "Wat moet ik doen als ik mijn baan verlies?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "24cf56c32117::real_user", "question": "Hoe kan ik stoppen met mijn baan?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "ebc6e6c6d096::real_user", "question": "Mag ik mijn medewerker meteen laten gaan?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "9a7d0fd195b8::real_user", "question": "Wanneer mag ik direct worden ontslagen?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "a9de66dda918::real_user", "question": "Hoe moet ik het aanpakken als ik iemand wil wegsturen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "42bb7a1b3702::real_user", "question": "Kan een baas geld krijgen als hij een plek biedt om iets te leren?", "term_overlap": 0.1667, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "44eb305e4253::real_user", "question": "Wie moet elk jaar een verslag afleggen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "3be7b24c2360::real_user", "question": "Wat is die Dienstenrichtlijn voor de overheid precies?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "e3231038b660::real_user", "question": "Wat moet ik doen als de bank zegt dat ik geen rekening mag openen voor mijn werk?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "6526c227846f::real_user", "question": "Wat krijg ik te horen van de opvang als mijn kleine naar school gaat?", "term_overlap": 0.2, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "960716e3292a::real_user", "question": "Hoe kan ik mijn geregistreerd partnerschap stopzetten?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "0460ec164896::real_user", "question": "Wanneer mag ik Fries praten?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "a502c53f9037::real_user", "question": "Hoe kan ik een scheiding aanvragen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "673e7596d3a8::real_user", "question": "Hoe kan ik een opvang voor kinderen beginnen?", "term_overlap": 0.6667, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "a4d3e85918aa::real_user", "question": "Kan mijn kind met een beperking een andere toets doen?", "term_overlap": 0.75, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "0eadbb034a97::real_user", "question": "Wanneer moet ik een Amerikaans nummer invullen bij mijn belastingaangifte?", "term_overlap": 0.75, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "92a33184e844::real_user", "question": "Mijn leerling wordt steeds extremer, wat kan ik doen?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "a1e584c1684d::real_user", "question": "Hoeveel verdien ik als basisschoolleraar?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "2dc55769c9fe::real_user", "question": "Wat kan ik doen met een associate degree?", "term_overlap": 1.0, "longest_ngram": 4, "flagged": true, "variant": "real_user"}
+{"item_id": "48302c854f56::real_user", "question": "Kunnen ze mijn info van mijn kind wel goed bewaren als de gemeente en de jeugdzorg het met elkaar delen?", "term_overlap": 0.375, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "5d07492a70f2::real_user", "question": "Wat zijn de regels voor hoe lang een vrachtwagenchauffeur mag rijden en wanneer hij moet rusten?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "9fd7bd9c9758::real_user", "question": "Wat moet ik doen als mijn kind is meegenomen naar een ander land?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "d70f9c480f08::real_user", "question": "Iemand heeft mijn gegevens gestolen, wat moet ik nu doen?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "70113a9ae17c::real_user", "question": "Hoe zorg ik dat iemand niet mijn gegevens steelt?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "b0f28b12ddef::real_user", "question": "Wie betaalt de hulp voor de mentale problemen van mijn kind?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "e78c2b3b50eb::real_user", "question": "Hoe zie ik of een oudere slecht behandeld wordt?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "3ac57c3e336d::real_user", "question": "Hoe kan ik mensen helpen om makkelijk van het ziekenhuis naar een andere plek of naar huis te gaan?", "term_overlap": 0.4286, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "5ad5cc1d9e73::real_user", "question": "Wat moet ik doen als ik denk dat de persoon die over mijn geld of zaken gaat niet eerlijk is?", "term_overlap": 0.4286, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "2d0b7f5d863c::real_user", "question": "Wat moet ik precies bespreken met de dokter over de behandeling?", "term_overlap": 0.25, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "e1cff994f91e::real_user", "question": "Mag ik een schoonheidsoperatie in het buitenland krijgen?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "57f7aae1d04c::real_user", "question": "Mag ik een bord neerzetten bij de weg?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "e28b83c43fe1::real_user", "question": "Wat is een belastingverdrag eigenlijk?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "7dcc19210158::real_user", "question": "Wie betaalt eigenlijk voor die mensen die hier nu wonen?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "de2063147295::real_user", "question": "Kunnen de kids van vluchtelingen naar school?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "6299c82f9cb3::real_user", "question": "Hoe zorg ik dat ik niet in het zicht van een grote truck terechtkom?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "0e00ffbfb31a::real_user", "question": "Wat doet Nederland als er ergens in het buitenland een kernramp gebeurt?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "6220a04cd347::real_user", "question": "Wat moet ik doen als ik wil gaan studeren?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "b52b0aa9ba5a::real_user", "question": "Wat is die eCall in mijn wagen?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "c0fc9e5f297d::real_user", "question": "Kunnen ze zien wie ik ben en waar ik ben als ik via mijn telefoon naar 112 bel?", "term_overlap": 0.4, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "7b648d070595::real_user", "question": "Wat is het verschil tussen een sociale woning, een middenhuurwoning en een woning in de vrije sector?", "term_overlap": 0.8333, "longest_ngram": 4, "flagged": true, "variant": "real_user"}
+{"item_id": "7243dc183a44::real_user", "question": "Wat is die CE-markering bij bouwmaterialen?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "510edcd016cc::real_user", "question": "Hoeveel kun je maximaal lenen met NHG?", "term_overlap": 0.2, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "ec637ed2f241::real_user", "question": "Wanneer moet ik mijn lichten aan doen?", "term_overlap": 1.0, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "df5e9d42c7a2::real_user", "question": "Hoe kijken ze wie er gewonnen heeft bij de provinciale en waterschapsverkiezingen?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "f24774f8ef31::real_user", "question": "Ik heb geen stempas, wat moet ik doen?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "2c6e6c885d9c::real_user", "question": "Mag een site zomaar cookies gebruiken zonder dat ik er iets voor hoef te doen?", "term_overlap": 0.3333, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "ddedff2a2843::real_user", "question": "Hoe kan ik me inschrijven voor een studie?", "term_overlap": 0.5, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "2d326c3b94c8::real_user", "question": "Wat moet ik doen voor mijn kleine die naar school moet?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "ecf3a09f1faa::real_user", "question": "Wat moet ik doen als ik mijn huis aan iemand wil laten wonen?", "term_overlap": 0.0, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "4dd9fac2097a::real_user", "question": "Hoe kan ik me inschrijven voor een opleiding?", "term_overlap": 1.0, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "b867ebc5a535::real_user", "question": "Hoeveel mag ik van het loon van mijn personeel aftrekken voor de woning en de verzekering?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "bc04f41c4c96::real_user", "question": "Wat moet ik doen als ik de rekeningen van iemand die overleden is moet betalen?", "term_overlap": 0.25, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "44ba77b2b148::real_user", "question": "Waar kan ik die pillen halen?", "term_overlap": 0.0, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "b4e2f541ea27::real_user", "question": "Hoe kan ik zien welke pillen ik met een briefje van de dokter moet halen?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "281c83625798::real_user", "question": "Wat heb ik eraan als ik mijn medicijnen bij de dokter en de apotheek haal?", "term_overlap": 0.4, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "e7d1886de6e9::real_user", "question": "Mag een dokter me iets geven dat niet voor mijn kwaal is?", "term_overlap": 0.3333, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "de6489afa94e::real_user", "question": "Hoe krijg ik een label voor mijn huis?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "befab1f9e295::real_user", "question": "Wat moet ik doen als mijn nummerplaat weg is?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "b08c764f0bb9::real_user", "question": "Mag mijn club vuurwerk mogen afgaan?", "term_overlap": 0.5, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "451472af7696::real_user", "question": "Wat moet ik doen als ik naar een zorghuis ga?", "term_overlap": 0.0, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "e9337a2fdc40::real_user", "question": "Wat is een cao precies?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "03222ed47a83::real_user", "question": "Wat moet ik doen als ik naar Nederland verhuis?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "22d34e213e4f::real_user", "question": "Mag ik folie of een coating op mijn ramen plakken?", "term_overlap": 0.0, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "e07e958695bb::real_user", "question": "Krijg ik geld terug als ik mijn schilderij doorverkoop?", "term_overlap": 0.75, "longest_ngram": 1, "flagged": true, "variant": "real_user"}
+{"item_id": "8489019c8278::real_user", "question": "Mag ik foto's, muziek of teksten van anderen gebruiken?", "term_overlap": 0.6, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "10c310b169a7::real_user", "question": "Hoe kan ik een patent aanvragen?", "term_overlap": 1.0, "longest_ngram": 2, "flagged": true, "variant": "real_user"}
+{"item_id": "dad54b5c1a2d::real_user", "question": "Wat gebeurt er als ik een boete krijg omdat ik te hard reed of iets fout deed op de weg?", "term_overlap": 0.2857, "longest_ngram": 4, "flagged": true, "variant": "real_user"}
+{"item_id": "368641ee7303::real_user", "question": "Wat moet ik doen als ik wil gaan trouwen?", "term_overlap": 0.6667, "longest_ngram": 3, "flagged": true, "variant": "real_user"}
+{"item_id": "b6ab17210d7f::real_user", "question": "Wat moet ik doen als ik met iemand gaat wonen?", "term_overlap": 0.3333, "longest_ngram": 3, "flagged": false, "variant": "real_user"}
+{"item_id": "8b6446d9eb61::real_user", "question": "Wat moet ik doen als ik een samenlevingscontract wil?", "term_overlap": 0.5, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "8625325aa8f2::real_user", "question": "Mag ik een straf krijgen als ik mensen vervoer zonder de juiste papieren?", "term_overlap": 0.1667, "longest_ngram": 1, "flagged": false, "variant": "real_user"}
+{"item_id": "7bb0c39a3d60::real_user", "question": "Kunnen ze me helpen met de kosten om het asbest weg te halen?", "term_overlap": 0.4, "longest_ngram": 2, "flagged": false, "variant": "real_user"}
+{"item_id": "a886cf3dbb3b::real_user", "question": "Wat moet ik doen als ik een geelpoothoornaar zie?", "term_overlap": 0.6667, "longest_ngram": 2, "flagged": true, "variant": "real_user"}

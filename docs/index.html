@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG Reality Check: does your RAG work on real questions?</title>
+<meta name="description" content="An open-source audit that shows how much of a RAG benchmark score comes from questions copying their own answers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F3F5F6; --sheet:#FFFFFF; --ink:#18202B; --slate:#5A6573; --rule:#D3D9DE;
+  --mark:#FFE35A; --drop:#C7362B; --bar:#2D5BD3; --go:#1E7a3C;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --measure:62ch;
+}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink)}
+body{margin:0;font-family:var(--body);font-size:1.125rem;line-height:1.65;font-optical-sizing:auto}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--bar);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+
+/* top bar */
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-family:var(--display);font-size:1rem}
+.top b{font-weight:700;letter-spacing:-.01em}
+.top nav{display:flex;gap:22px}
+.top nav a{text-decoration:none;color:var(--slate)}
+.top nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero{padding:56px 0 24px}
+h1{font-family:var(--display);font-weight:740;font-stretch:90%;font-size:clamp(2.7rem,7vw,5.8rem);
+   line-height:.98;letter-spacing:-.022em;margin:0;max-width:15ch}
+h1 .line{display:block}
+h1 .lost{color:var(--drop)}
+.lede{max-width:var(--measure);font-size:1.3rem;line-height:1.55;color:#2c3643;margin:28px 0 0}
+
+/* specimen */
+.specimen{margin:56px 0 0;background:var(--sheet);border:1px solid var(--rule);border-radius:4px;
+          display:grid;grid-template-columns:1fr 1fr}
+.side{padding:34px 36px 30px}
+.side + .side{border-left:1px solid var(--rule)}
+.who{font-family:var(--display);font-size:.95rem;color:var(--slate);margin:0 0 14px}
+.q{font-family:var(--display);font-weight:560;font-size:clamp(1.5rem,2.6vw,2.15rem);line-height:1.22;
+   letter-spacing:-.015em;margin:0;min-height:3.7em}
+.q .w{position:relative;z-index:0}
+.q .hl{background-image:linear-gradient(100deg,transparent 0 2%,var(--mark) 3% 97%,transparent 98%);
+       background-repeat:no-repeat;background-position:0 62%;background-size:0% 58%;
+       animation:sweep .55s cubic-bezier(.3,.7,.3,1) forwards}
+@keyframes sweep{to{background-size:100% 58%}}
+.rank{display:inline-flex;align-items:baseline;gap:8px;margin-top:22px;font-family:var(--display);font-size:1.05rem}
+.rank strong{font-size:1.6rem;font-weight:720;letter-spacing:-.02em}
+.rank.lost strong{color:var(--drop)}
+.spec-foot{grid-column:1 / -1;display:flex;justify-content:space-between;align-items:center;gap:16px;
+           border-top:1px solid var(--rule);padding:14px 36px;font-family:var(--display);font-size:.95rem;color:var(--slate)}
+.key{display:inline-flex;align-items:center;gap:8px}
+.key i{display:inline-block;width:26px;height:12px;background:var(--mark);border-radius:2px}
+button{font:inherit;font-family:var(--display);cursor:pointer}
+.next{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:9px 18px;font-size:.95rem}
+.next:hover{background:#2b3747}
+
+/* sections */
+section{padding:96px 0 0}
+h2{font-family:var(--display);font-weight:700;font-stretch:88%;font-size:clamp(1.9rem,3.6vw,2.9rem);
+   line-height:1.05;letter-spacing:-.025em;margin:0 0 18px;max-width:22ch}
+.prose{max-width:var(--measure)}
+.prose p{margin:0 0 1em}
+.muted{color:var(--slate)}
+
+/* chart */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;margin-top:36px}
+.panel{background:var(--sheet);border:1px solid var(--rule);border-radius:4px;padding:26px 28px 18px}
+.panel h3{font-family:var(--display);font-weight:640;font-size:1.15rem;margin:0 0 4px;letter-spacing:-.01em}
+.panel .sub{font-size:.95rem;color:var(--slate);margin:0 0 18px}
+.row{display:grid;grid-template-columns:minmax(120px,40%) 1fr;gap:14px;align-items:center;padding:7px 0}
+.row .lab{font-family:var(--display);font-size:.98rem;line-height:1.25}
+.track{position:relative;height:26px}
+.track .b{position:absolute;left:0;top:3px;height:20px;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.track .v{position:absolute;top:2px;font-family:var(--display);font-weight:650;font-size:1rem;
+          font-variant-numeric:tabular-nums;padding-left:8px;white-space:nowrap}
+.row.first .b{background:var(--slate)}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-family:var(--display);font-size:.9rem;
+     line-height:1.35;padding:9px 12px;border-radius:4px;max-width:340px;opacity:0;transition:opacity .12s;z-index:10}
+.tip.on{opacity:1}
+table.data{border-collapse:collapse;width:100%;font-family:var(--display);font-size:.95rem;margin-top:14px}
+table.data th,table.data td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--rule)}
+table.data td.n,table.data th.n{text-align:right;font-variant-numeric:tabular-nums}
+details{margin-top:18px}
+summary{font-family:var(--display);cursor:pointer;color:var(--slate)}
+
+/* waffle */
+.leak{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:start;margin-top:8px}
+.big{font-family:var(--display);font-weight:780;font-stretch:80%;font-size:clamp(4rem,9vw,7.4rem);line-height:.9;
+     letter-spacing:-.04em;margin:8px 0 14px}
+.waffle{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;background:var(--sheet);border:1px solid var(--rule);
+        border-radius:4px;padding:14px}
+.waffle span{aspect-ratio:1;background:#E4E8EB;border-radius:2px}
+.waffle span.f{background:var(--mark);box-shadow:inset 0 0 0 1px rgba(24,32,43,.18)}
+.waffle span:hover{outline:2px solid var(--ink);outline-offset:1px}
+.legend{display:flex;gap:22px;font-family:var(--display);font-size:.95rem;margin-top:12px;color:var(--slate)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:7px;vertical-align:-1px}
+.split{font-family:var(--display);margin-top:26px;border-top:1px solid var(--rule)}
+.split div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--rule)}
+.split b{font-weight:680;font-variant-numeric:tabular-nums}
+
+/* decision */
+.decision{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;background:var(--sheet);
+          border:1px solid var(--rule);border-left:6px solid var(--go);border-radius:4px;padding:30px 34px;margin-top:30px}
+.decision.nogo{border-left-color:var(--drop)}
+.verdict{font-family:var(--display);font-weight:800;font-stretch:78%;font-size:4.2rem;line-height:1;letter-spacing:-.03em;color:var(--go)}
+.decision.nogo .verdict{color:var(--drop)}
+.decision dl{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;margin:0;font-family:var(--display);font-size:1rem}
+.decision dt{color:var(--slate)}
+.decision dd{margin:0;font-variant-numeric:tabular-nums}
+
+/* checks */
+.checks{margin-top:30px;border-top:2px solid var(--ink)}
+.check{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.check h3{font-family:var(--display);font-weight:640;font-size:1.3rem;line-height:1.25;margin:0;letter-spacing:-.01em}
+.check p{margin:0}
+
+/* run */
+pre{background:var(--ink);color:#E9EEF2;border-radius:4px;padding:22px 24px;overflow-x:auto;font-size:.92rem;line-height:1.6;
+    font-family:ui-monospace,"Cascadia Code",Consolas,monospace;margin:26px 0 0}
+pre .c{color:#93A0AE}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-block;font-family:var(--display);font-weight:600;text-decoration:none;border-radius:999px;padding:13px 24px;font-size:1.02rem}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.primary:hover{background:#2b3747}
+.btn.ghost{border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:var(--sheet)}
+
+footer{margin-top:110px;border-top:1px solid var(--rule);padding:30px 0 50px;font-family:var(--display);font-size:.95rem;color:var(--slate)}
+footer p{margin:0 0 6px;max-width:80ch}
+
+@media (max-width:820px){
+  .specimen,.leak,.check{grid-template-columns:1fr}
+  .top nav a[href="#findings"]{display:none}
+  .side + .side{border-left:0;border-top:1px solid var(--rule)}
+  .side{padding:26px 22px}
+  .spec-foot{padding:14px 22px;flex-wrap:wrap}
+  .leak{gap:28px}
+  .check{gap:8px}
+  .decision{grid-template-columns:1fr;gap:16px}
+  section{padding-top:72px}
+  .top nav{gap:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  .q .hl{animation:none;background-size:100% 58%}
+  .tip{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <b>RAG Reality Check</b>
+    <nav aria-label="Project links"><a href="#findings">Findings</a><a href="#run">Run it</a><a href="https://github.com/MusaedMusaedSadeqMusaedAl-Fareh225739/rag-reality-check">GitHub</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1 id="headline"></h1>
+      <p class="lede" id="lede"></p>
+
+      <figure class="specimen" aria-live="polite">
+        <div class="side">
+          <p class="who">The benchmark asks</p>
+          <p class="q" id="q-orig"></p>
+          <div class="rank" id="r-orig"></div>
+        </div>
+        <div class="side">
+          <p class="who" id="who-real">A citizen asks</p>
+          <p class="q" id="q-real"></p>
+          <div class="rank lost" id="r-real"></div>
+        </div>
+        <figcaption class="spec-foot">
+          <span class="key"><i aria-hidden="true"></i>Highlighted words appear word-for-word in the answer page</span>
+          <span><span id="counter"></span>&ensp;<button class="next" id="next" type="button">Show another example</button></span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <section id="findings" aria-labelledby="h-styles">
+      <h2 id="h-styles">Same documents. Same answers. Only the wording changes.</h2>
+      <div class="prose"><p id="styles-intro"></p></div>
+      <div class="panels" id="panels"></div>
+      <details><summary>Show the numbers as a table</summary><div id="table"></div></details>
+    </section>
+
+    <section aria-labelledby="h-leak">
+      <div class="leak">
+        <div>
+          <h2 id="h-leak">Most benchmark questions copy their own answer.</h2>
+          <p class="big" id="leak-big"></p>
+          <div class="prose"><p id="leak-text"></p></div>
+          <div class="split" id="split"></div>
+        </div>
+        <div>
+          <div class="waffle" id="waffle" role="img"></div>
+          <div class="legend"><span><i style="background:var(--mark)"></i><span id="lg-f"></span></span>
+            <span><i style="background:#E4E8EB"></i><span id="lg-c"></span></span></div>
+          <p class="muted" style="font-size:.95rem;margin-top:10px">One square per question. Hover to read it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="decision-sec" aria-labelledby="h-dec" hidden>
+      <h2 id="h-dec">A decision rule, written down before the results.</h2>
+      <div class="prose"><p>Teams often try a new set-up, see a higher number and ship it. Here the rule is fixed first and its fingerprint is printed in the report, so nobody can move the goalposts afterwards.</p></div>
+      <div id="decision"></div>
+    </section>
+
+    <section id="judge-sec" aria-labelledby="h-judge" hidden>
+      <h2 id="h-judge">Can the AI grader be trusted?</h2>
+      <div class="prose" id="judge"></div>
+    </section>
+
+    <section aria-labelledby="h-checks">
+      <h2 id="h-checks">Four questions most RAG evaluations skip</h2>
+      <div class="checks">
+        <div class="check"><h3>Is the benchmark testing understanding or string matching?</h3>
+          <p>Measures how many of each question's words appear in its own answer, and compares scores on copied and clean questions.</p></div>
+        <div class="check"><h3>Does it still work when people ask in their own words?</h3>
+          <p>Rewrites every question three ways: without the official key terms, reworded, and as an ordinary citizen would type it. A second model rejects any rewrite that changes the meaning.</p></div>
+        <div class="check"><h3>Is the new set-up really better?</h3>
+          <p>Compares two retrieval set-ups on the same questions with an exact McNemar test and a decision rule fixed in advance: GO or NO-GO.</p></div>
+        <div class="check"><h3>Can the AI grader be trusted?</h3>
+          <p>Exports a blind sheet for a person to label, then measures agreement with the grader (Cohen's kappa). A grader that disagrees with people shouldn't report quality.</p></div>
+      </div>
+    </section>
+
+    <section id="run" aria-labelledby="h-run">
+      <h2 id="h-run">Run it on your own system</h2>
+      <div class="prose"><p>Works offline, or with any OpenAI-compatible model: Ollama, vLLM, llama.cpp or a hosted API. These results ran on one laptop GPU with open-weight models, so no documents left the machine.</p></div>
+<pre><code><span class="c"># install</span>
+pip install git+https://github.com/MusaedMusaedSadeqMusaedAl-Fareh225739/rag-reality-check
+
+<span class="c"># audit a corpus: one JSON line per document (id, title, text)</span>
+ragcheck audit --corpus docs.jsonl --variants ablation,reworded,real_user \
+  --retrievers bm25,hybrid --prereg rule.yaml
+
+<span class="c"># open out/report.html</span></code></pre>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/MusaedMusaedSadeqMusaedAl-Fareh225739/rag-reality-check">Read the code on GitHub</a>
+        <a class="btn ghost" href="https://www.alfareh.nl/">Ask about a 5-day RAG audit</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Musaed Al-Fareh, AI engineer in the Netherlands. Open source under the MIT licence.</p>
+    <p id="foot-data"></p>
+    <p>Demo data: vraag-en-antwoord pages from rijksoverheid.nl, published under CC0. This project is independent and not affiliated with the Dutch government.</p>
+  </footer>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script type="application/json" id="data">{"meta": {"tool": "rag-reality-check 0.1.0", "created": "2026-12-12 01:07 UTC", "corpus": "rijksoverheid_faq.jsonl", "documents": 400, "chunks": 1064, "chunk_words": 180, "questions": 400, "questions_scored": 215, "meaning_kept": {"reworded": 0.8575, "real_user": 0.6025}, "seed": 42, "lang": "nl", "variants": ["original", "ablation", "reworded", "real_user"], "retrievers": ["bm25", "hybrid"], "primary_retriever": "bm25", "realistic_variant": "real_user", "chat_model": "gemma4:12b", "check_model": "qwen3:14b", "embed_model": "qwen3-embedding:0.6b"}, "retrieval": {"bm25": {"original": {"n": 215, "hit@1": 0.7348837209302326, "hit@1_ci": [0.6721338228085987, 0.7893872042721757], "hit@3": 0.9069767441860465, "hit@3_ci": [0.860690652212674, 0.9389744937193607], "hit@5": 0.9348837209302325, "hit@5_ci": [0.8936801249655801, 0.9608192024017941], "hit@10": 0.9720930232558139, "hit@10_ci": [0.9404628389731454, 0.987148730308015], "mrr": 0.8208379475821337, "mrr_ci": [0.7785622000738279, 0.8606589147286822]}, "ablation": {"n": 215, "hit@1": 0.20930232558139536, "hit@1_ci": [0.16026494610951464, 0.2685456639390319], "hit@3": 0.30697674418604654, "hit@3_ci": [0.24916048539432867, 0.3715697596779063], "hit@5": 0.39069767441860465, "hit@5_ci": [0.32794396454580144, 0.45728882483245203], "hit@10": 0.5023255813953489, "hit@10_ci": [0.43603923659190846, 0.5685302785277032], "mrr": 0.2862421557770395, "mrr_ci": [0.23474344776670358, 0.339562569213732]}, "reworded": {"n": 215, "hit@1": 0.23255813953488372, "hit@1_ci": [0.1810832035365216, 0.2934225577081412], "hit@3": 0.4, "hit@3_ci": [0.3368239122036408, 0.4666869376530593], "hit@5": 0.4372093023255814, "hit@5_ci": [0.37258052870445135, 0.5040425630660348], "hit@10": 0.5348837209302325, "hit@10_ci": [0.4681837246639047, 0.6003590021302696], "mrr": 0.32785345145810263, "mrr_ci": [0.27494647471391653, 0.3839904023624954]}, "real_user": {"n": 215, "hit@1": 0.4, "hit@1_ci": [0.3368239122036408, 0.4666869376530593], "hit@3": 0.5488372093023256, "hit@3_ci": [0.4820448716445185, 0.6139149458673256], "hit@5": 0.6, "hit@5_ci": [0.5333130623469408, 0.6631760877963592], "hit@10": 0.6697674418604651, "hit@10_ci": [0.604405310778761, 0.7291692929528877], "mrr": 0.4816315983757844, "mrr_ci": [0.4233831672203765, 0.5403580657069029]}}, "hybrid": {"original": {"n": 215, "hit@1": 0.8093023255813954, "hit@1_ci": [0.751540510276039, 0.8562050006323075], "hit@3": 0.9255813953488372, "hit@3_ci": [0.8825443948364142, 0.9536768720525137], "hit@5": 0.9674418604651163, "hit@5_ci": [0.9343313032196546, 0.9841412358222824], "hit@10": 0.986046511627907, "hit@10_ci": [0.9597851639978122, 0.995243496001018], "mrr": 0.8770265780730897, "mrr_ci": [0.8400166112956811, 0.9115171650055371]}, "ablation": {"n": 215, "hit@1": 0.24651162790697675, "hit@1_ci": [0.19368672865497266, 0.3082361233073599], "hit@3": 0.35348837209302325, "hit@3_ci": [0.29266971053123797, 0.41945083693322943], "hit@5": 0.42790697674418604, "hit@5_ci": [0.36360630953261086, 0.4947387217594287], "hit@10": 0.49767441860465117, "hit@10_ci": [0.4314697214722968, 0.5639607634080915], "mrr": 0.3189128829826504, "mrr_ci": [0.2611886304909561, 0.375359911406423]}, "reworded": {"n": 215, "hit@1": 0.42790697674418604, "hit@1_ci": [0.36360630953261086, 0.4947387217594287], "hit@3": 0.586046511627907, "hit@3_ci": [0.5192606731314825, 0.6498113862941478], "hit@5": 0.6465116279069767, "hit@5_ci": [0.5805491630667705, 0.7073302894687619], "hit@10": 0.772093023255814, "hit@10_ci": [0.7115335353283283, 0.8230997336662322], "mrr": 0.5276799557032115, "mrr_ci": [0.4706127722406792, 0.5872093023255814]}, "real_user": {"n": 215, "hit@1": 0.5627906976744186, "hit@1_ci": [0.49595743693396527, 0.6274194712955486], "hit@3": 0.6837209302325581, "hit@3_ci": [0.6187994273042583, 0.7421922671450603], "hit@5": 0.7627906976744186, "hit@5_ci": [0.7016305891783895, 0.8147246193377246], "hit@10": 0.8511627906976744, "hit@10_ci": [0.7974394331368257, 0.8925573499245301], "mrr": 0.6456035437430786, "mrr_ci": [0.5887430786267995, 0.6994186046511628]}}}, "leakage": {"original": {"n": 215, "mean_term_overlap": 0.8353841860465115, "share_flagged": 0.8604651162790697, "share_overlap_ge_0.8": 0.6511627906976745}, "ablation": {"n": 215, "mean_term_overlap": 0.5548190697674419, "share_flagged": 0.5255813953488372, "share_overlap_ge_0.8": 0.40930232558139534}, "reworded": {"n": 215, "mean_term_overlap": 0.3283023255813953, "share_flagged": 0.2744186046511628, "share_overlap_ge_0.8": 0.06976744186046512}, "real_user": {"n": 215, "mean_term_overlap": 0.49615255813953485, "share_flagged": 0.39069767441860465, "share_overlap_ge_0.8": 0.12558139534883722}}, "stratified": {"bm25": {"leaky": {"n": 185, "hit@5": 0.9621621621621622}, "clean": {"n": 30, "hit@5": 0.7666666666666667}}, "hybrid": {"leaky": {"n": 185, "hit@5": 0.972972972972973}, "clean": {"n": 30, "hit@5": 0.9333333333333333}}}, "comparisons": [{"name": "Hybrid (BM25 + embeddings) instead of BM25", "baseline": "bm25", "candidate": "hybrid", "variant": "real_user", "metric": "hit@5", "n": 215, "baseline_score": 0.6, "candidate_score": 0.7627906976744186, "delta": 0.16279069767441867, "delta_ci": [0.11162790697674418, 0.21395348837209302], "test": "exact McNemar", "p_value": 5.529727786779404e-10, "alpha": 0.05, "min_improvement": 0.03, "decision": "GO", "reasons": [], "prereg_sha256": "7ff0d1873ff49e5d3666288b07acacb05a76fdc8457660a87fbce70707e03f52", "only_baseline_correct": 1, "only_candidate_correct": 36}], "calibration": null, "examples": [{"original": "Kan ik huurtoeslag krijgen?", "overlap": 1.0, "realistic": "Heb ik recht op extra geld voor mijn huur?", "rank_original": 1, "rank_realistic": null, "copied": [2, 3]}, {"original": "Hoe kan ik als minderjarige gezag over mijn kind krijgen?", "overlap": 1.0, "realistic": "Hoe kan ik de baas worden over mijn kind als ik zelf nog jong ben?", "rank_original": 1, "rank_realistic": null, "copied": [4, 5, 8, 9]}, {"original": "Wanneer mag mijn kind naar de basisschool?", "overlap": 1.0, "realistic": "Wanneer mag mijn kleine naar school?", "rank_original": 2, "rank_realistic": null, "copied": [3, 6]}, {"original": "Wat kan ik doen bij (vermoedens van) kindermishandeling?", "overlap": 1.0, "realistic": "Wat moet ik doen als ik denk dat een kind mishandeld wordt?", "rank_original": 1, "rank_realistic": null, "copied": [3, 5, 7]}, {"original": "Hoe kan ik mijn mening geven over de politiek?", "overlap": 1.0, "realistic": "Hoe kan ik laten weten wat ik vind van hoe het land wordt bestuurd?", "rank_original": 1, "rank_realistic": null, "copied": [4, 5, 8]}, {"original": "Ik wil iemand ontslaan. Wat is mijn opzegtermijn?", "overlap": 1.0, "realistic": "Hoe lang moet ik van tevoren zeggen dat iemand moet stoppen?", "rank_original": 1, "rank_realistic": null, "copied": [3, 7]}, {"original": "Wat is de hoogte van het collegegeld op de hogeschool of de universiteit?", "overlap": 1.0, "realistic": "Hoeveel moet ik betalen voor de studie?", "rank_original": 1, "rank_realistic": null, "copied": [3, 6, 9, 12]}, {"original": "Ik heb zorg nodig: maak een overzicht van wat u moet weten en regelen", "overlap": 1.0, "realistic": "Wat moet ik doen als ik hulp wil?", "rank_original": 3, "rank_realistic": null, "copied": [2, 3, 4, 6, 11, 13]}], "squares": [{"q": "Kan ik met behoud van een WW-uitkering een eigen bedrijf starten?", "o": 0.8, "f": true}, {"q": "Hoe hoog is mijn IOAZ-uitkering?", "o": 0.5, "f": false}, {"q": "Kom ik in aanmerking voor een lerarenbeurs?", "o": 0.6667, "f": true}, {"q": "Mag mijn verhuurder mij een tijdelijk huurcontract aanbieden?", "o": 1.0, "f": true}, {"q": "Hoe hoog is mijn IOAW-uitkering?", "o": 0.5, "f": false}, {"q": "Welke regels gelden er voor dak- en thuisloze mensen in de bijstand?", "o": 0.5, "f": false}, {"q": "Kan ik huurtoeslag krijgen?", "o": 1.0, "f": true}, {"q": "Vergoedt mijn zorgverzekering medicijnen tegen allergie?", "o": 1.0, "f": true}, {"q": "Waar vind ik informatie over zwanger zijn in Nederlandse Gebarentaal (NGT)?", "o": 0.8333, "f": true}, {"q": "Wanneer heb ik recht op een Ziektewet-uitkering?", "o": 1.0, "f": true}, {"q": "Wanneer heb ik recht op een Ziektewet-uitkering in het buitenland?", "o": 0.6667, "f": true}, {"q": "Hoe hoog is mijn Ziektewet-uitkering?", "o": 0.5, "f": false}, {"q": "Waar vind ik informatie over de Ziektewet-uitkering in Nederlandse Gebarentaal (NGT)?", "o": 1.0, "f": true}, {"q": "Hoe kan ik als minderjarige gezag over mijn kind krijgen?", "o": 1.0, "f": true}, {"q": "Wat kan ik doen als iemand mij met een rechtszaak het zwijgen wil opleggen (SLAPP)?", "o": 1.0, "f": true}, {"q": "Wanneer moet ik mijn kind aanmelden op de basisschool?", "o": 1.0, "f": true}, {"q": "Wanneer mag mijn kind naar de basisschool?", "o": 1.0, "f": true}, {"q": "Krijg ik subsidie voor zonnepanelen?", "o": 1.0, "f": true}, {"q": "Wat zijn de tarieven voor een paspoort of identiteitskaart als ik in het buitenland woon?", "o": 1.0, "f": true}, {"q": "Hoe lang is een paspoort of Nederlandse identiteitskaart geldig?", "o": 0.8, "f": true}, {"q": "Wat kost een paspoort of identiteitskaart?", "o": 1.0, "f": true}, {"q": "Hoeveel betaal ik voor incassokosten?", "o": 0.3333, "f": false}, {"q": "Hoe kan ik de hoogte van mijn WW-uitkering berekenen?", "o": 1.0, "f": true}, {"q": "Hoe hoog is mijn Wajong-uitkering?", "o": 0.5, "f": false}, {"q": "Hoe hoog is mijn AOW?", "o": 1.0, "f": true}, {"q": "Hoe hoog is de Anw-uitkering?", "o": 0.5, "f": false}, {"q": "Hoeveel geld moeten vve’s reserveren voor groot onderhoud?", "o": 0.8333, "f": true}, {"q": "Wat kan ik doen bij (vermoedens van) kindermishandeling?", "o": 1.0, "f": true}, {"q": "Hoe kan ik mijn mening geven over de politiek?", "o": 1.0, "f": true}, {"q": "Kan ik eten en drinken afhalen in mijn eigen beker of bakje?", "o": 0.8333, "f": true}, {"q": "Hoe vraag ik een Verklaring Omtrent het Gedrag (VOG) aan?", "o": 0.4, "f": false}, {"q": "Hoe kan ik iemand anders vragen om voor mij te stemmen?", "o": 1.0, "f": true}, {"q": "Wat kost het om een zorgverzekering af te sluiten?", "o": 0.75, "f": true}, {"q": "Betaal ik een eigen bijdrage voor ondersteuning uit de Wmo?", "o": 0.8, "f": true}, {"q": "Hoeveel eigen bijdrage voor zorg uit de Wet langdurige zorg (Wlz) betaal ik?", "o": 0.625, "f": true}, {"q": "Waar kan ik een klacht indienen over een overheidsinstantie?", "o": 1.0, "f": true}, {"q": "Is ziekenvervoer opgenomen in het basispakket van de zorgverzekering?", "o": 0.75, "f": true}, {"q": "Welke medicijnen krijg ik vergoed?", "o": 1.0, "f": true}, {"q": "Waar kan ik stemmen op 17 maart 2027?", "o": 1.0, "f": true}, {"q": "Waar stem ik voor bij de waterschapsverkiezingen?", "o": 0.5, "f": false}, {"q": "Heb ik een brevet nodig voor ballonvaren, zweefvliegen,  schermvliegen en deltavliegen?", "o": 1.0, "f": true}, {"q": "Hoe lang mag mijn nachtdienst duren?", "o": 0.6667, "f": true}, {"q": "Welke invloed heeft het energielabel op de huurpunten van mijn woning?", "o": 0.75, "f": true}, {"q": "Welke verschillende soorten huurcontracten zijn er voor een woning?", "o": 0.75, "f": true}, {"q": "Mag ik met een pabodiploma lesgeven in het voortgezet onderwijs?", "o": 1.0, "f": true}, {"q": "Hoeveel partneralimentatie krijg of betaal ik?", "o": 0.3333, "f": false}, {"q": "Hoe hoog zijn de boetes in Nederland?", "o": 1.0, "f": true}, {"q": "Welke eisen gelden er voor opslag van vuurwerk door bedrijven?", "o": 0.4, "f": false}, {"q": "Heeft mijn kind een eigen paspoort of identiteitskaart nodig?", "o": 1.0, "f": true}, {"q": "Ik word ontslagen. Wat is de opzegtermijn van mijn werkgever?", "o": 0.75, "f": true}, {"q": "Ik wil iemand ontslaan. Wat is mijn opzegtermijn?", "o": 1.0, "f": true}, {"q": "Waar kan ik klachten over geluidsoverlast van vliegtuigen melden?", "o": 1.0, "f": true}, {"q": "Wat is de hoogte van het collegegeld op de hogeschool of de universiteit?", "o": 1.0, "f": true}, {"q": "Welk Cx-label heeft mijn drone?", "o": 1.0, "f": true}, {"q": "Kan ik als (startende) zelfstandige bedrijfskapitaal lenen of krijgen?", "o": 0.8, "f": true}, {"q": "Ik word 18 jaar: maak een overzicht van wat je moet weten en regelen", "o": 0.8571, "f": true}, {"q": "Welke boetes en straffen krijg ik voor het bezitten of afsteken van verboden vuurwerk?", "o": 1.0, "f": true}, {"q": "Ik heb zorg nodig: maak een overzicht van wat u moet weten en regelen", "o": 1.0, "f": true}, {"q": "Waar kan ik melden dat informatie over reizen niet voor iedereen toegankelijk is?", "o": 0.8, "f": true}, {"q": "Stoppen met mijn studie: maak een overzicht van wat je moet weten en regelen", "o": 0.1667, "f": false}, {"q": "Krijg ik een vergoeding voor pleegzorg?", "o": 1.0, "f": true}, {"q": "Hoe vraag ik een gehandicaptenparkeerkaart aan?", "o": 0.5, "f": false}, {"q": "Krijg ik een tegemoetkoming als ik met gevaarlijke stoffen gewerkt heb en ziek ben?", "o": 0.6, "f": true}, {"q": "Mag ik als vrijwilliger mensen vervoeren?", "o": 1.0, "f": true}, {"q": "Waar vraag ik een VISpas aan?", "o": 1.0, "f": true}, {"q": "Mag ik appen, bellen en naar muziek luisteren als ik op de weg rijd?", "o": 0.5, "f": false}, {"q": "Buitenlandse partner naar Nederland halen: maak een overzicht van wat u moet weten en regelen", "o": 1.0, "f": true}, {"q": "Naar Nederland komen voor werk: maak een overzicht van wat u moet weten en regelen", "o": 1.0, "f": true}, {"q": "Wanneer betaal ik een eigen risico voor mijn zorg?", "o": 0.75, "f": true}, {"q": "Welke achternaam kan ik voor mijn kind kiezen?", "o": 1.0, "f": true}, {"q": "Waar moet ik zijn met een klacht over jeugdhulp?", "o": 1.0, "f": true}, {"q": "Waar moet ik aan denken als ik de voornaam voor mijn kind kies?", "o": 0.5, "f": false}, {"q": "Mag ik mijn kind 2 achternamen geven?", "o": 1.0, "f": true}, {"q": "Kind geboren in buitenland: hoe aangifte doen?", "o": 1.0, "f": true}, {"q": "Hoe kan ik een spelfout in de geboorteakte laten verbeteren?", "o": 0.75, "f": true}, {"q": "Hoe doe ik aangifte van een geboorte?", "o": 0.6667, "f": true}, {"q": "Geboorte kind in vervoermiddel: waar aangifte doen?", "o": 1.0, "f": true}, {"q": "Mijn partner heeft zorg nodig: maak een overzicht van wat u moet weten en regelen", "o": 1.0, "f": true}, {"q": "Mijn ouder heeft zorg nodig: maak een overzicht van wat u moet weten en regelen", "o": 1.0, "f": true}, {"q": "Kan ik met een zelftest mijn gezondheid testen?", "o": 1.0, "f": true}, {"q": "Waar vind ik informatie over de verkiezingen in Nederlandse Gebarentaal?", "o": 1.0, "f": true}, {"q": "Wanneer gaat mijn AOW in?", "o": 0.5, "f": false}, {"q": "Wat staat er in het Financieel Jaarverslag van het Rijk (FJR)?", "o": 0.8, "f": true}, {"q": "Zijn medische hulpmiddelen opgenomen in het basispakket?", "o": 0.75, "f": true}, {"q": "Krijg ik tandartskosten vergoed?", "o": 0.5, "f": false}, {"q": "Zijn fysiotherapie en oefentherapie opgenomen in het basispakket?", "o": 0.75, "f": true}, {"q": "Is een zorgverzekering verplicht?", "o": 1.0, "f": true}, {"q": "Heb ik (nog) recht op een WAO-uitkering?", "o": 1.0, "f": true}, {"q": "Veel gestelde vragen functiemix", "o": 0.3333, "f": false}, {"q": "Hoe kan ik in Nederland lesgeven met een buitenlandse opleiding?", "o": 1.0, "f": true}, {"q": "Hoe word ik schoolleider in het voortgezet onderwijs?", "o": 0.75, "f": true}, {"q": "Wat doet de leerlingenraad in het onderwijs?", "o": 0.6667, "f": true}, {"q": "Kan ik zorg vanuit de Wet langdurige zorg (Wlz) ook thuis krijgen?", "o": 0.8571, "f": true}, {"q": "Kan ik een klacht indienen over de Raad voor de Kinderbescherming?", "o": 1.0, "f": true}, {"q": "Moet ik als vreemdeling mijn verhuizing doorgeven aan de Immigratie- en Naturalisatiedienst?", "o": 0.8, "f": true}, {"q": "Kan ik mijn buitenlandse straf uitzitten in Nederland?", "o": 1.0, "f": true}, {"q": "Hoe werkt (super)snelrecht?", "o": 0.6667, "f": true}, {"q": "Kan ik als spermadonor of eiceldonor bezwaar maken tegen het doorgeven van mijn gegevens?", "o": 1.0, "f": true}, {"q": "Hoe regelen basisscholen de schooltijden en lesuren?", "o": 1.0, "f": true}, {"q": "Hoe kan ik als Surinamer (oud-Nederlander) de Nederlandse nationaliteit terugkrijgen?", "o": 1.0, "f": true}, {"q": "Krijgen leerlingen met een handicap extra onderwijsvoorzieningen?", "o": 1.0, "f": true}, {"q": "Kan ik informatie opvragen uit het Nationaal Register Overledenen (NRO)?", "o": 1.0, "f": true}, {"q": "Mogen asielzoekers vrijwilligerswerk doen?", "o": 1.0, "f": true}, {"q": "Voor welke documenten kan ik terecht bij ambassades en consulaten in het buitenland?", "o": 1.0, "f": true}, {"q": "Krijg ik een vergoeding als ik tijdens mijn leven een orgaan doneer?", "o": 0.6, "f": true}, {"q": "Hoe stel ik mijn lichaam na overlijden ter beschikking aan de wetenschap?", "o": 0.8333, "f": true}, {"q": "Wat moet ik weten als ik vuurwerk wil verkopen?", "o": 0.6667, "f": true}, {"q": "Mag ik worden ontslagen als ik ziek of arbeidsongeschikt ben?", "o": 1.0, "f": true}, {"q": "Ik heb werk en ik ben langdurig ziek: maak een overzicht van wat u moet weten en regelen", "o": 1.0, "f": true}, {"q": "Wat is de minimumsnelheid voor wegverkeer?", "o": 1.0, "f": true}, {"q": "Wat zijn verkeersregelaars en verkeersbrigadiers?", "o": 1.0, "f": true}, {"q": "Waar mag ik met een gehandicaptenparkeerkaart parkeren?", "o": 1.0, "f": true}, {"q": "Moet mijn kind in de auto in een kinderzitje?", "o": 1.0, "f": true}, {"q": "Hoe kan ik mijn verhuizing doorgeven aan de gemeente?", "o": 1.0, "f": true}, {"q": "Wanneer ben ik mantelzorger?", "o": 1.0, "f": true}, {"q": "Wat is een leerbaan?", "o": 1.0, "f": true}, {"q": "Hoeveel leerlingen mogen er in een klaslokaal zitten?", "o": 0.4, "f": false}, {"q": "Wie houdt toezicht op de leerplicht?", "o": 1.0, "f": true}, {"q": "Wat moet ik als zorgaanbieder regelen om te voldoen aan de Wet kwaliteit, klachten en geschillen zorg (Wkkgz)?", "o": 1.0, "f": true}, {"q": "Wanneer ontvang ik een diploma of getuigschrift?", "o": 0.6667, "f": true}, {"q": "Wat heb ik nodig als ik mijn medicijnen meeneem op reis?", "o": 0.75, "f": true}, {"q": "Waar kan ik opvragen of een overleden familielid een testament had?", "o": 0.75, "f": true}, {"q": "Hoe kan ik een klacht indienen over postbezorging?", "o": 1.0, "f": true}, {"q": "Wat moet ik doen als ik een klacht heb over een luchtvaartmaatschappij?", "o": 1.0, "f": true}, {"q": "Krijg ik hulp als ik ga vliegen met mijn beperkte mobiliteit?", "o": 0.8, "f": true}, {"q": "Krijg ik subsidie voor een warmtepomp?", "o": 1.0, "f": true}, {"q": "Betaal ik btw over mijn energierekening?", "o": 0.6667, "f": true}, {"q": "Kan ik als slachtoffer rechtsbijstand krijgen?", "o": 0.6667, "f": true}, {"q": "Hoe kan ik een klacht indienen over mijn advocaat?", "o": 1.0, "f": true}, {"q": "Overlijden: maak een overzicht van wat u moet weten en regelen", "o": 1.0, "f": true}, {"q": "Wat zijn mijn rechten en plichten als ik word aangehouden voor een strafbaar feit?", "o": 0.6667, "f": true}, {"q": "Hoe vergroot ik de veiligheid van mijn bedrijf?", "o": 0.6667, "f": true}, {"q": "Waar kan ik als prostituee onveilige werkomstandigheden melden?", "o": 0.75, "f": true}, {"q": "Wat is het verschil tussen een paspoort en een identiteitskaart?", "o": 0.6667, "f": true}, {"q": "Waar kan ik een paspoort of ID-kaart aanvragen als ik in het buitenland woon?", "o": 1.0, "f": true}, {"q": "Wat kan ik doen als ik slachtoffer ben van doxing?", "o": 1.0, "f": true}, {"q": "Hoe weet ik of het gehalte aan goud, zilver of platina in een artikel klopt?", "o": 0.8571, "f": true}, {"q": "Waar kan ik mijn elektrische auto opladen?", "o": 1.0, "f": true}, {"q": "Wie mogen archeologisch vooronderzoek of een opgraving doen?", "o": 1.0, "f": true}, {"q": "Waar kan ik melding maken van afbeeldingen van kinderporno op internet?", "o": 0.8, "f": true}, {"q": "Kan ik subsidie krijgen voor het isoleren van mijn huis?", "o": 1.0, "f": true}, {"q": "Wat gebeurt er tijdens een NAVO-top?", "o": 1.0, "f": true}, {"q": "Wat moet ik doen als ik word ontslagen?", "o": 0.3333, "f": false}, {"q": "Hoe kan ik ontslag nemen?", "o": 1.0, "f": true}, {"q": "Kan ik het contract met mijn werknemer per direct opzeggen?", "o": 1.0, "f": true}, {"q": "Wanneer mag ik op staande voet worden ontslagen?", "o": 1.0, "f": true}, {"q": "Wat moet ik doen als ik een werknemer wil ontslaan?", "o": 0.6667, "f": true}, {"q": "Kunnen werkgevers subsidie krijgen als zij een leerplaats aanbieden?", "o": 1.0, "f": true}, {"q": "Welke zorgaanbieders hebben een jaarverantwoordingsplicht?", "o": 1.0, "f": true}, {"q": "Wat betekent de Dienstenrichtlijn voor overheden?", "o": 0.6667, "f": true}, {"q": "Wat kan ik doen als de bank mijn aanvraag voor een zakelijke betaalrekening voor mijn bedrijf afwijst?", "o": 0.7143, "f": true}, {"q": "Welke informatie verstrekt de kinderopvang als mijn kind naar de basisschool gaat?", "o": 0.6667, "f": true}, {"q": "Welke manieren zijn er om mijn geregistreerd partnerschap te beëindigen?", "o": 0.75, "f": true}, {"q": "Wanneer mag ik het Fries gebruiken?", "o": 1.0, "f": true}, {"q": "Hoe vraag ik een scheiding aan?", "o": 0.5, "f": false}, {"q": "Hoe kan ik een kinderopvang starten?", "o": 1.0, "f": true}, {"q": "Is er een aangepaste doorstroomtoets voor kinderen met een beperking?", "o": 1.0, "f": true}, {"q": "Wanneer heb ik een Amerikaans identificatienummer (SSN/TIN) nodig bij mijn belastingaangifte?", "o": 1.0, "f": true}, {"q": "Mijn leerling dreigt te radicaliseren. Waar kan ik hulp of informatie krijgen?", "o": 0.8333, "f": true}, {"q": "Wat verdien ik als leraar in het primair onderwijs?", "o": 0.75, "f": true}, {"q": "Wat kan ik na een associate degree opleiding doen?", "o": 1.0, "f": true}, {"q": "Zijn de gegevens van mijn kind veilig bij digitale uitwisseling tussen gemeente en jeugdbescherming?", "o": 1.0, "f": true}, {"q": "Wat is er wettelijk geregeld voor de rijtijden en rusttijden bij wegvervoer?", "o": 0.4, "f": false}, {"q": "Wat kan ik doen als mijn kind naar het buitenland is ontvoerd?", "o": 0.75, "f": true}, {"q": "Ik ben slachtoffer van identiteitsfraude. Wat kan ik doen?", "o": 1.0, "f": true}, {"q": "Hoe kan ik identiteitsfraude voorkomen?", "o": 1.0, "f": true}, {"q": "Wie  vergoedt de hulp bij psychische problemen van mijn kind?", "o": 0.2, "f": false}, {"q": "Hoe herken ik ouderenmishandeling?", "o": 0.5, "f": false}, {"q": "Waar vind ik hulp voor een soepele overgang van mijn patiënten tussen ziekenhuis, tijdelijk verblijf of thuis?", "o": 0.4444, "f": false}, {"q": "Wat kan ik doen als (ik vermoed dat) mijn bewindvoerder, curator of mentor onbetrouwbaar is?", "o": 0.6667, "f": true}, {"q": "Wat bespreek ik met de behandelaar over de cosmetische ingreep?", "o": 0.75, "f": true}, {"q": "Kan ik een cosmetische ingreep in het buitenland laten doen?", "o": 1.0, "f": true}, {"q": "Mag ik een reclamebord langs de weg plaatsen?", "o": 1.0, "f": true}, {"q": "Wat is een belastingverdrag?", "o": 1.0, "f": true}, {"q": "Waar komt het geld voor de opvang van asielzoekers vandaan?", "o": 0.8, "f": true}, {"q": "Gaan kinderen van asielzoekers naar school?", "o": 1.0, "f": true}, {"q": "Hoe blijf ik als fietser uit de dode hoek van een vrachtwagen?", "o": 1.0, "f": true}, {"q": "Hoe is Nederland voorbereid op een kernongeval in het buitenland?", "o": 1.0, "f": true}, {"q": "Studeren: maak een overzicht van wat je moet weten en regelen", "o": 0.8, "f": true}, {"q": "Wat is het systeem eCall in mijn auto?", "o": 1.0, "f": true}, {"q": "Zijn mijn nummer en plaats bekend als ik alarmnummer 112 mobiel bel?", "o": 0.5714, "f": false}, {"q": "Wat is het verschil tussen een sociale huurwoning, een middenhuurwoning en een huurwoning in de vrije sector?", "o": 0.8333, "f": true}, {"q": "Wat is CE-markering voor bouwproducten?", "o": 1.0, "f": true}, {"q": "Wat is het maximale bedrag aan hypotheek voor Nationale Hypotheek Garantie (NHG)?", "o": 1.0, "f": true}, {"q": "Wanneer moet ik mijn autoverlichting gebruiken?", "o": 1.0, "f": true}, {"q": "Hoe wordt de uitslag vastgesteld van de verkiezingen voor de Provinciale Staten en de waterschappen?", "o": 0.8333, "f": true}, {"q": "Stempas kwijt of niet ontvangen. Wat nu?", "o": 1.0, "f": true}, {"q": "Mag een website ongevraagd cookies plaatsen?", "o": 0.75, "f": true}, {"q": "Hoe meld ik me aan voor een opleiding aan de hogeschool (hbo) of universiteit?", "o": 1.0, "f": true}, {"q": "Uw kind gaat naar de basisschool: maak een overzicht van wat u moet weten en regelen", "o": 1.0, "f": true}, {"q": "Een woning verhuren: maak een overzicht van wat u moet weten en regelen", "o": 1.0, "f": true}, {"q": "Hoe meld ik mij aan voor een mbo-opleiding?", "o": 1.0, "f": true}, {"q": "Welke kosten voor huur en zorgverzekering mag ik inhouden op het minimumloon van mijn werknemer?", "o": 1.0, "f": true}, {"q": "Wat moet ik doen als ik schulden erf?", "o": 0.3333, "f": false}, {"q": "Waar kan ik medicijnen kopen?", "o": 1.0, "f": true}, {"q": "Hoe controleer ik voor welke medicijnen ik een recept nodig heb?", "o": 1.0, "f": true}, {"q": "Wat zijn de voordelen als ik receptmedicijnen via mijn arts en apotheek krijg?", "o": 0.8, "f": true}, {"q": "Mag een arts een medicijn voorschrijven dat niet voor mijn ziekte is?", "o": 1.0, "f": true}, {"q": "Hoe kom ik als huiseigenaar aan een energielabel voor mijn woning?", "o": 0.5, "f": false}, {"q": "Wat moet ik doen als ik een kentekenplaat kwijt ben of als deze is gestolen?", "o": 1.0, "f": true}, {"q": "Kan mijn vereniging toestemming krijgen om vuurwerk af te steken?", "o": 0.8333, "f": true}, {"q": "Naar een verpleeghuis verhuizen: maak een overzicht van wat u moet weten en regelen", "o": 1.0, "f": true}, {"q": "Wat is een cao?", "o": 1.0, "f": true}, {"q": "Wat moet ik regelen als ik in Nederland kom wonen?", "o": 0.75, "f": true}, {"q": "Mag ik folie of coating aanbrengen op mijn autoruiten?", "o": 0.25, "f": false}, {"q": "Krijg ik een vergoeding bij doorverkoop van mijn kunstwerk?", "o": 1.0, "f": true}, {"q": "Mag ik teksten, muziek of foto's van anderen gebruiken?", "o": 0.6, "f": true}, {"q": "Hoe vraag ik octrooi (patent) aan?", "o": 1.0, "f": true}, {"q": "Wat gebeurt er als ik een boete krijg voor een verkeersovertreding of snelheidsovertreding?", "o": 0.25, "f": false}, {"q": "Trouwen: maak een overzicht van wat u moet weten en regelen", "o": 0.8, "f": true}, {"q": "Samenwonen: maak een overzicht van wat u moet weten en regelen", "o": 0.8, "f": true}, {"q": "Samenlevingscontract afsluiten: maak een overzicht van wat u moet weten en regelen", "o": 0.6667, "f": true}, {"q": "Kan ik als taxichauffeur een boete krijgen als ik zonder chauffeurskaart of vergunning taxidiensten aanbied?", "o": 0.7143, "f": true}, {"q": "Kan ik subsidie krijgen om asbest te verwijderen?", "o": 0.75, "f": true}, {"q": "Wat moet ik doen als ik een geelpoothoornaar zie?", "o": 0.6667, "f": true}], "realistic": "real_user", "repo": "https://github.com/MusaedMusaedSadeqMusaedAl-Fareh225739/rag-reality-check", "site": "https://www.alfareh.nl/"}</script>
+<script>
+(function(){
+const D = JSON.parse(document.getElementById('data').textContent);
+const M = D.meta, P = M.primary_retriever, R = D.realistic;
+const pct = x => x == null ? '–' : (100*x).toFixed(1).replace('.0','') + '%';
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const LABEL = {original:'Benchmark wording', ablation:'Official key terms removed',
+               reworded:'Reworded, same meaning', real_user:'Asked like a citizen'};
+const RNAME = {bm25:'Keyword search (BM25)', dense:'Embedding search', hybrid:'Hybrid search (keywords + embeddings)'};
+const $ = id => document.getElementById(id);
+
+// headline
+const ret = D.retrieval[P];
+const orig = ret.original['hit@5'], real = R ? ret[R]['hit@5'] : null;
+$('headline').innerHTML = '<span class="line">The benchmark<br>said ' + pct(orig) + '.</span>' +
+  (R ? '<span class="line lost">' + (R==='ablation' ? 'Without the jargon:<br>' : 'Real questions:<br>') + pct(real) + '.</span>' : '');
+$('lede').textContent = 'An audit of a search system over ' + M.documents + ' Dutch government Q&A pages. ' +
+  'The standard benchmark finds the right page in the top 5 almost every time, because its questions reuse the answer’s own words. ' +
+  (R === 'ablation' ? 'Remove just the two official key terms each question shares with its answer, and the score falls to ' + pct(real) + '.'
+   : R ? 'Ask the same things the way people do, and the score falls to ' + pct(real) + '.' : '');
+
+// specimen
+const ex = D.examples; let k = 0;
+function words(q, copied, animate){
+  const set = new Set(copied); let n = 0;
+  return q.split(' ').map((w,i) => {
+    if (!set.has(i)) return esc(w);
+    const m = w.match(/^(.*?)([?.,!:;]*)$/);
+    return '<span class="w hl" style="animation-delay:' + (animate ? 0.25 + 0.18*(n++) : 0) + 's">' + esc(m[1]) + '</span>' + esc(m[2]);
+  }).join(' ');
+}
+function rank(r){ return r ? '<span>Found at</span><strong>#' + r + '</strong>' : '<strong>Not found</strong><span>in the top 10</span>'; }
+function show(i, animate){
+  const e = ex[i];
+  $('q-orig').innerHTML = words(e.original, e.copied, animate);
+  $('r-orig').innerHTML = rank(e.rank_original);
+  $('q-real').textContent = e.realistic;
+  $('r-real').innerHTML = rank(e.rank_realistic);
+  $('r-real').classList.toggle('lost', !e.rank_realistic || e.rank_realistic > 5);
+  $('counter').textContent = (i+1) + ' of ' + ex.length;
+}
+if (ex.length){
+  $('who-real').textContent = R === 'ablation' ? 'Without the official key terms' : 'A citizen asks';
+  show(0, true);
+  $('next').onclick = () => { k = (k+1) % ex.length; show(k, true); };
+  if (ex.length < 2) $('next').hidden = true;
+} else { document.querySelector('.specimen').hidden = true; }
+
+// tooltip
+const tip = $('tip');
+function tipOn(ev, html){ tip.innerHTML = html; tip.classList.add('on'); tipMove(ev); }
+function tipMove(ev){ const x = Math.min(ev.clientX + 14, innerWidth - 360); tip.style.left = x + 'px'; tip.style.top = (ev.clientY + 16) + 'px'; }
+function tipOff(){ tip.classList.remove('on'); }
+
+// bars
+$('styles-intro').textContent = 'Each bar is the share of ' + M.questions_scored + ' questions where the right page lands in the top 5 results (hit@5). ' +
+  'The grey bar is what a typical benchmark reports; the blue bars are the same questions phrased differently.';
+let panels = '', rows = '';
+for (const [rn, per] of Object.entries(D.retrieval)){
+  panels += '<div class="panel"><h3>' + esc(RNAME[rn] || rn) + '</h3><p class="sub">Right page in the top 5</p>';
+  M.variants.forEach((v,i) => {
+    const s = per[v], w = (100*s['hit@5']).toFixed(1);
+    panels += '<div class="row' + (i===0?' first':'') + '" data-tip="' + esc(LABEL[v]||v) + ': ' + pct(s['hit@5']) +
+      '<br>95% interval ' + pct(s['hit@5_ci'][0]) + ' to ' + pct(s['hit@5_ci'][1]) + '<br>' + s.n + ' questions">' +
+      '<span class="lab">' + esc(LABEL[v]||v) + '</span><span class="track"><span class="b" style="width:' + w + '%"></span>' +
+      '<span class="v" style="left:' + w + '%">' + pct(s['hit@5']) + '</span></span></div>';
+    rows += '<tr><td>' + esc(RNAME[rn]||rn) + '</td><td>' + esc(LABEL[v]||v) + '</td><td class="n">' + pct(s['hit@1']) +
+      '</td><td class="n">' + pct(s['hit@5']) + '</td><td class="n">' + pct(s['hit@10']) + '</td><td class="n">' + s.mrr.toFixed(3) + '</td></tr>';
+  });
+  panels += '</div>';
+}
+$('panels').innerHTML = panels;
+$('table').innerHTML = '<table class="data"><tr><th>Search</th><th>Question style</th><th class="n">hit@1</th><th class="n">hit@5</th><th class="n">hit@10</th><th class="n">MRR</th></tr>' + rows + '</table>';
+document.querySelectorAll('.row').forEach(r => {
+  r.addEventListener('mouseenter', e => tipOn(e, r.dataset.tip));
+  r.addEventListener('mousemove', tipMove); r.addEventListener('mouseleave', tipOff);
+});
+
+// leakage
+const L = D.leakage.original, sq = D.squares, nf = sq.filter(s => s.f).length;
+$('leak-big').textContent = pct(L.share_flagged);
+$('leak-text').textContent = 'of the ' + sq.length + ' benchmark questions share most of their words, or a run of four words or more, with the page that answers them. ' +
+  'On average ' + pct(L.mean_term_overlap) + ' of a question’s words can be found in its answer. The search engine only has to match strings.';
+const st = D.stratified[P];
+$('split').innerHTML = '<div><span>Copied questions, found in top 5</span><b>' + pct(st.leaky['hit@5']) + '</b></div>' +
+  '<div><span>Clean questions, found in top 5</span><b>' + pct(st.clean['hit@5']) + '</b></div>';
+$('lg-f').textContent = nf + ' copy their answer';
+$('lg-c').textContent = (sq.length - nf) + ' don’t';
+const W = $('waffle');
+W.setAttribute('aria-label', nf + ' of ' + sq.length + ' questions copy wording from their answer');
+W.innerHTML = sq.slice().sort((a,b) => b.f - a.f || b.o - a.o).map((s,i) =>
+  '<span class="' + (s.f?'f':'') + '" data-i="' + i + '"></span>').join('');
+const sorted = sq.slice().sort((a,b) => b.f - a.f || b.o - a.o);
+W.addEventListener('mousemove', e => {
+  const i = e.target.dataset && e.target.dataset.i; if (i == null) return tipOff();
+  const s = sorted[+i];
+  tipOn(e, esc(s.q) + '<br><span style="opacity:.75">' + pct(s.o) + ' of its words appear in its answer</span>');
+});
+W.addEventListener('mouseleave', tipOff);
+
+// decision
+if (D.comparisons && D.comparisons.length){
+  const c = D.comparisons[0], go = c.decision === 'GO';
+  $('decision-sec').hidden = false;
+  $('decision').innerHTML = '<div class="decision' + (go?'':' nogo') + '"><div class="verdict">' + (go?'GO':'NO-GO') + '</div><dl>' +
+    '<dt>Question</dt><dd>' + esc(RNAME[c.candidate]||c.candidate) + ' instead of ' + esc(RNAME[c.baseline]||c.baseline) + ', on questions in the style \u201c' + esc((LABEL[c.variant]||c.variant).toLowerCase()) + '\u201d</dd>' +
+    '<dt>Rule</dt><dd>Gain of at least ' + (100*c.min_improvement).toFixed(0) + ' points and p &lt; ' + c.alpha + '</dd>' +
+    '<dt>Result</dt><dd>' + pct(c.baseline_score) + ' → ' + pct(c.candidate_score) + ' (' + (c.delta>=0?'+':'') + (100*c.delta).toFixed(1) + ' points, 95% interval ' +
+      (100*c.delta_ci[0]).toFixed(1) + ' to ' + (100*c.delta_ci[1]).toFixed(1) + ')</dd>' +
+    '<dt>Test</dt><dd>Exact McNemar, p ' + (c.p_value < 0.0001 ? '&lt; 0.0001' : '= ' + c.p_value.toFixed(4)) + ', ' + c.n + ' paired questions</dd>' +
+    '</dl></div>';
+}
+
+// judge
+const J = D.calibration;
+if (J && J.kappa != null){
+  $('judge-sec').hidden = false;
+  $('judge').innerHTML = '<p>The AI grader agreed with a person on ' + pct(J.agreement) + ' of ' + J.n + ' answers. Agreement corrected for chance (Cohen’s kappa) is <b>' +
+    J.kappa.toFixed(2) + '</b>, so the grader is <b>' + esc(J.verdict) + '</b>. It passes ' + pct(J.judge_pass_rate) + ' of answers where the person passes ' + pct(J.human_pass_rate) + '.</p>';
+}
+
+$('foot-data').textContent = 'Generated by ' + M.tool + ' on ' + M.created + '. ' + M.documents + ' documents, ' + M.chunks + ' chunks' +
+  (M.chat_model ? ', questions rewritten by ' + M.chat_model + ' and checked by ' + M.check_model : '') + (M.embed_model ? ', embeddings by ' + M.embed_model : '') + '.';
+})();
+</script>
+</body>
+</html>

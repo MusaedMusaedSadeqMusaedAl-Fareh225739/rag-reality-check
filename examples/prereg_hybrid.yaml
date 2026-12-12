@@ -1,0 +1,9 @@
+# Decision rule, written down BEFORE running the comparison.
+# Commit this file first; the report prints its SHA-256 so the rule can't be changed afterwards.
+name: "Hybrid (BM25 + embeddings) instead of BM25"
+baseline: bm25
+candidate: hybrid
+variant: real_user      # judge on realistic questions, not the leaky benchmark
+metric: hit@5
+alpha: 0.05             # exact McNemar test on paired questions
+min_improvement: 0.03   # at least +3 percentage points, otherwise not worth the extra infrastructure

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or its method, please cite it as below."
+title: "RAG Reality Check: auditing retrieval-augmented generation on realistic questions"
+type: software
+authors:
+  - family-names: "Al-Fareh"
+    given-names: "Musaed"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-12
+repository-code: "https://github.com/MusaedMusaedSadeqMusaedAl-Fareh225739/rag-reality-check"
+url: "https://musaedmusaedsadeqmusaedal-fareh225739.github.io/rag-reality-check/"
+keywords:
+  - retrieval-augmented generation
+  - evaluation
+  - benchmark leakage
+  - LLM-as-a-judge
+  - Dutch NLP

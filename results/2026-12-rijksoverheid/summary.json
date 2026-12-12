@@ -1,0 +1,396 @@
+{
+  "meta": {
+    "tool": "rag-reality-check 0.1.0",
+    "created": "2026-12-12 01:07 UTC",
+    "corpus": "rijksoverheid_faq.jsonl",
+    "documents": 400,
+    "chunks": 1064,
+    "chunk_words": 180,
+    "questions": 400,
+    "questions_scored": 215,
+    "meaning_kept": {
+      "reworded": 0.8575,
+      "real_user": 0.6025
+    },
+    "seed": 42,
+    "lang": "nl",
+    "variants": [
+      "original",
+      "ablation",
+      "reworded",
+      "real_user"
+    ],
+    "retrievers": [
+      "bm25",
+      "hybrid"
+    ],
+    "primary_retriever": "bm25",
+    "realistic_variant": "real_user",
+    "chat_model": "gemma4:12b",
+    "check_model": "qwen3:14b",
+    "embed_model": "qwen3-embedding:0.6b"
+  },
+  "retrieval": {
+    "bm25": {
+      "original": {
+        "n": 215,
+        "hit@1": 0.7348837209302326,
+        "hit@1_ci": [
+          0.6721338228085987,
+          0.7893872042721757
+        ],
+        "hit@3": 0.9069767441860465,
+        "hit@3_ci": [
+          0.860690652212674,
+          0.9389744937193607
+        ],
+        "hit@5": 0.9348837209302325,
+        "hit@5_ci": [
+          0.8936801249655801,
+          0.9608192024017941
+        ],
+        "hit@10": 0.9720930232558139,
+        "hit@10_ci": [
+          0.9404628389731454,
+          0.987148730308015
+        ],
+        "mrr": 0.8208379475821337,
+        "mrr_ci": [
+          0.7785622000738279,
+          0.8606589147286822
+        ]
+      },
+      "ablation": {
+        "n": 215,
+        "hit@1": 0.20930232558139536,
+        "hit@1_ci": [
+          0.16026494610951464,
+          0.2685456639390319
+        ],
+        "hit@3": 0.30697674418604654,
+        "hit@3_ci": [
+          0.24916048539432867,
+          0.3715697596779063
+        ],
+        "hit@5": 0.39069767441860465,
+        "hit@5_ci": [
+          0.32794396454580144,
+          0.45728882483245203
+        ],
+        "hit@10": 0.5023255813953489,
+        "hit@10_ci": [
+          0.43603923659190846,
+          0.5685302785277032
+        ],
+        "mrr": 0.2862421557770395,
+        "mrr_ci": [
+          0.23474344776670358,
+          0.339562569213732
+        ]
+      },
+      "reworded": {
+        "n": 215,
+        "hit@1": 0.23255813953488372,
+        "hit@1_ci": [
+          0.1810832035365216,
+          0.2934225577081412
+        ],
+        "hit@3": 0.4,
+        "hit@3_ci": [
+          0.3368239122036408,
+          0.4666869376530593
+        ],
+        "hit@5": 0.4372093023255814,
+        "hit@5_ci": [
+          0.37258052870445135,
+          0.5040425630660348
+        ],
+        "hit@10": 0.5348837209302325,
+        "hit@10_ci": [
+          0.4681837246639047,
+          0.6003590021302696
+        ],
+        "mrr": 0.32785345145810263,
+        "mrr_ci": [
+          0.27494647471391653,
+          0.3839904023624954
+        ]
+      },
+      "real_user": {
+        "n": 215,
+        "hit@1": 0.4,
+        "hit@1_ci": [
+          0.3368239122036408,
+          0.4666869376530593
+        ],
+        "hit@3": 0.5488372093023256,
+        "hit@3_ci": [
+          0.4820448716445185,
+          0.6139149458673256
+        ],
+        "hit@5": 0.6,
+        "hit@5_ci": [
+          0.5333130623469408,
+          0.6631760877963592
+        ],
+        "hit@10": 0.6697674418604651,
+        "hit@10_ci": [
+          0.604405310778761,
+          0.7291692929528877
+        ],
+        "mrr": 0.4816315983757844,
+        "mrr_ci": [
+          0.4233831672203765,
+          0.5403580657069029
+        ]
+      }
+    },
+    "hybrid": {
+      "original": {
+        "n": 215,
+        "hit@1": 0.8093023255813954,
+        "hit@1_ci": [
+          0.751540510276039,
+          0.8562050006323075
+        ],
+        "hit@3": 0.9255813953488372,
+        "hit@3_ci": [
+          0.8825443948364142,
+          0.9536768720525137
+        ],
+        "hit@5": 0.9674418604651163,
+        "hit@5_ci": [
+          0.9343313032196546,
+          0.9841412358222824
+        ],
+        "hit@10": 0.986046511627907,
+        "hit@10_ci": [
+          0.9597851639978122,
+          0.995243496001018
+        ],
+        "mrr": 0.8770265780730897,
+        "mrr_ci": [
+          0.8400166112956811,
+          0.9115171650055371
+        ]
+      },
+      "ablation": {
+        "n": 215,
+        "hit@1": 0.24651162790697675,
+        "hit@1_ci": [
+          0.19368672865497266,
+          0.3082361233073599
+        ],
+        "hit@3": 0.35348837209302325,
+        "hit@3_ci": [
+          0.29266971053123797,
+          0.41945083693322943
+        ],
+        "hit@5": 0.42790697674418604,
+        "hit@5_ci": [
+          0.36360630953261086,
+          0.4947387217594287
+        ],
+        "hit@10": 0.49767441860465117,
+        "hit@10_ci": [
+          0.4314697214722968,
+          0.5639607634080915
+        ],
+        "mrr": 0.3189128829826504,
+        "mrr_ci": [
+          0.2611886304909561,
+          0.375359911406423
+        ]
+      },
+      "reworded": {
+        "n": 215,
+        "hit@1": 0.42790697674418604,
+        "hit@1_ci": [
+          0.36360630953261086,
+          0.4947387217594287
+        ],
+        "hit@3": 0.586046511627907,
+        "hit@3_ci": [
+          0.5192606731314825,
+          0.6498113862941478
+        ],
+        "hit@5": 0.6465116279069767,
+        "hit@5_ci": [
+          0.5805491630667705,
+          0.7073302894687619
+        ],
+        "hit@10": 0.772093023255814,
+        "hit@10_ci": [
+          0.7115335353283283,
+          0.8230997336662322
+        ],
+        "mrr": 0.5276799557032115,
+        "mrr_ci": [
+          0.4706127722406792,
+          0.5872093023255814
+        ]
+      },
+      "real_user": {
+        "n": 215,
+        "hit@1": 0.5627906976744186,
+        "hit@1_ci": [
+          0.49595743693396527,
+          0.6274194712955486
+        ],
+        "hit@3": 0.6837209302325581,
+        "hit@3_ci": [
+          0.6187994273042583,
+          0.7421922671450603
+        ],
+        "hit@5": 0.7627906976744186,
+        "hit@5_ci": [
+          0.7016305891783895,
+          0.8147246193377246
+        ],
+        "hit@10": 0.8511627906976744,
+        "hit@10_ci": [
+          0.7974394331368257,
+          0.8925573499245301
+        ],
+        "mrr": 0.6456035437430786,
+        "mrr_ci": [
+          0.5887430786267995,
+          0.6994186046511628
+        ]
+      }
+    }
+  },
+  "leakage": {
+    "original": {
+      "n": 215,
+      "mean_term_overlap": 0.8353841860465115,
+      "share_flagged": 0.8604651162790697,
+      "share_overlap_ge_0.8": 0.6511627906976745
+    },
+    "ablation": {
+      "n": 215,
+      "mean_term_overlap": 0.5548190697674419,
+      "share_flagged": 0.5255813953488372,
+      "share_overlap_ge_0.8": 0.40930232558139534
+    },
+    "reworded": {
+      "n": 215,
+      "mean_term_overlap": 0.3283023255813953,
+      "share_flagged": 0.2744186046511628,
+      "share_overlap_ge_0.8": 0.06976744186046512
+    },
+    "real_user": {
+      "n": 215,
+      "mean_term_overlap": 0.49615255813953485,
+      "share_flagged": 0.39069767441860465,
+      "share_overlap_ge_0.8": 0.12558139534883722
+    }
+  },
+  "stratified": {
+    "bm25": {
+      "leaky": {
+        "n": 185,
+        "hit@5": 0.9621621621621622
+      },
+      "clean": {
+        "n": 30,
+        "hit@5": 0.7666666666666667
+      }
+    },
+    "hybrid": {
+      "leaky": {
+        "n": 185,
+        "hit@5": 0.972972972972973
+      },
+      "clean": {
+        "n": 30,
+        "hit@5": 0.9333333333333333
+      }
+    }
+  },
+  "examples": [
+    {
+      "original": "Kan ik huurtoeslag krijgen?",
+      "overlap": 1.0,
+      "realistic": "Heb ik recht op extra geld voor mijn huur?",
+      "rank_original": 1,
+      "rank_realistic": null
+    },
+    {
+      "original": "Hoe kan ik als minderjarige gezag over mijn kind krijgen?",
+      "overlap": 1.0,
+      "realistic": "Hoe kan ik de baas worden over mijn kind als ik zelf nog jong ben?",
+      "rank_original": 1,
+      "rank_realistic": null
+    },
+    {
+      "original": "Wanneer mag mijn kind naar de basisschool?",
+      "overlap": 1.0,
+      "realistic": "Wanneer mag mijn kleine naar school?",
+      "rank_original": 2,
+      "rank_realistic": null
+    },
+    {
+      "original": "Wat kan ik doen bij (vermoedens van) kindermishandeling?",
+      "overlap": 1.0,
+      "realistic": "Wat moet ik doen als ik denk dat een kind mishandeld wordt?",
+      "rank_original": 1,
+      "rank_realistic": null
+    },
+    {
+      "original": "Hoe kan ik mijn mening geven over de politiek?",
+      "overlap": 1.0,
+      "realistic": "Hoe kan ik laten weten wat ik vind van hoe het land wordt bestuurd?",
+      "rank_original": 1,
+      "rank_realistic": null
+    },
+    {
+      "original": "Ik wil iemand ontslaan. Wat is mijn opzegtermijn?",
+      "overlap": 1.0,
+      "realistic": "Hoe lang moet ik van tevoren zeggen dat iemand moet stoppen?",
+      "rank_original": 1,
+      "rank_realistic": null
+    },
+    {
+      "original": "Wat is de hoogte van het collegegeld op de hogeschool of de universiteit?",
+      "overlap": 1.0,
+      "realistic": "Hoeveel moet ik betalen voor de studie?",
+      "rank_original": 1,
+      "rank_realistic": null
+    },
+    {
+      "original": "Ik heb zorg nodig: maak een overzicht van wat u moet weten en regelen",
+      "overlap": 1.0,
+      "realistic": "Wat moet ik doen als ik hulp wil?",
+      "rank_original": 3,
+      "rank_realistic": null
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "Hybrid (BM25 + embeddings) instead of BM25",
+      "baseline": "bm25",
+      "candidate": "hybrid",
+      "variant": "real_user",
+      "metric": "hit@5",
+      "n": 215,
+      "baseline_score": 0.6,
+      "candidate_score": 0.7627906976744186,
+      "delta": 0.16279069767441867,
+      "delta_ci": [
+        0.11162790697674418,
+        0.21395348837209302
+      ],
+      "test": "exact McNemar",
+      "p_value": 5.529727786779404e-10,
+      "alpha": 0.05,
+      "min_improvement": 0.03,
+      "decision": "GO",
+      "reasons": [],
+      "prereg_sha256": "7ff0d1873ff49e5d3666288b07acacb05a76fdc8457660a87fbce70707e03f52",
+      "only_baseline_correct": 1,
+      "only_candidate_correct": 36
+    }
+  ],
+  "calibration": null
+}

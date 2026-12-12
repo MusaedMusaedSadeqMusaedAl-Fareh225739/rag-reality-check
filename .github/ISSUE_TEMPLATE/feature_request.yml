@@ -1,0 +1,15 @@
+name: Feature request
+description: A new check, corpus, retriever or report feature
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to measure or do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed approach
+      description: If you have one. Include how the result would be tested for significance.
